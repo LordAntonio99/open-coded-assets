@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open Coded Assets: free 3D models built with code</title>
+<meta name="description" content="Free game-ready 3D models with PBR textures. Turn them in the browser, download the FBX and maps.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path fill='none' stroke='%23a8231b' stroke-width='3' stroke-linejoin='round' d='M16 3 27 9.5v13L16 29 5 22.5v-13zM5 9.5 16 16l11-6.5M16 16v13'/></svg>">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="vendor/model-viewer.min.js"></script>
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header>
+  <p class="brand">Open Coded Assets</p>
+  <p>Free 3D models built with code, <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a></p>
+  <a class="repo" href="https://github.com/LordAntonio99/open-coded-assets">GitHub</a>
+</header>
+<main>
+  <section class="stage" aria-label="3D view">
+    <model-viewer id="viewer" camera-controls touch-action="pan-y" interaction-prompt="none"
+      min-field-of-view="10deg" min-camera-orbit="auto auto 14%"
+      environment-image="studio.hdr" tone-mapping="aces" exposure="1" shadow-intensity="0.9" shadow-softness="0.9"></model-viewer>
+    <p id="status" role="status"></p>
+    <button id="reset" type="button">Reset view</button>
+  </section>
+  <section class="sheet" aria-live="polite">
+    <h1 id="name"></h1>
+    <p id="kind"></p>
+    <p id="text"></p>
+    <dl id="specs"></dl>
+    <a id="download" class="download"></a>
+    <p class="note">FBX with full-size PBR maps (DirectX normals, packed ORM) and the GLB shown here. Credit “Open Coded Assets” and use it in anything, paid games included.</p>
+  </section>
+</main>
+<nav aria-label="Models, all at the same scale"><h2>All models, at one scale</h2><ul id="rack"></ul></nav>
+<footer>
+  <p>Surface models for games and renders: no working internals, not meant for 3D printing. Built with Python scripts written with AI assistance.</p>
+</footer>
+<noscript>This page needs JavaScript to show the models. The files are in the GitHub repository.</noscript>
+</body>
+</html>

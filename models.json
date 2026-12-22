@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "p08",
+    "name": "P08",
+    "kind": "9 mm toggle-lock pistol",
+    "text": "German army pistol of the late 1930s: worn bluing, hand-checkered walnut grips and an aluminium magazine base. Toggle, trigger, safety and magazine are separate rigged parts.",
+    "bones": 15,
+    "triangles": 197805, "size_mm": [222, 36, 140], "materials": 7, "aim_m": -0.016, "texture": 8192, "web_mb": 18.9, "zip_mb": 91
+  },
+  {
+    "slug": "sks",
+    "name": "SKS",
+    "kind": "7.62 mm carbine",
+    "text": "Semi-automatic carbine with walnut furniture and satin steel. Bolt, trigger and magazine are separate rigged parts.",
+    "bones": 5,
+    "triangles": 80358, "size_mm": [1028, 81, 188], "materials": 6, "aim_m": -0.032, "texture": 4096, "web_mb": 7.1, "zip_mb": 52
+  },
+  {
+    "slug": "katana",
+    "name": "Katana",
+    "kind": "Curved sword",
+    "text": "Polished blade with a wavy temper line, modelled cord wrap over an ivory grain, and a copper collar. Static mesh with collision hulls; no scabbard.",
+    "bones": 0,
+    "triangles": 74444, "size_mm": [1050, 78, 99], "materials": 1, "aim_m": 0.006, "texture": 4096, "web_mb": 12.2, "zip_mb": 84
+  },
+  {
+    "slug": "mosin",
+    "name": "Mosin 91/30",
+    "kind": "7.62 mm bolt-action rifle",
+    "text": "Infantry rifle after a 1939 example: straight bolt, round receiver, stained and varnished birch stock. The bolt, trigger and cartridges are separate rigged parts.",
+    "bones": 18,
+    "triangles": 98530, "size_mm": [1232, 98, 199], "materials": 7, "aim_m": 0.026, "texture": 8192, "web_mb": 9.9, "zip_mb": 281
+  }
+]
