@@ -30,5 +30,37 @@
     "text": "Infantry rifle after a 1939 example: straight bolt, round receiver, stained and varnished birch stock. The bolt, trigger and cartridges are separate rigged parts.",
     "bones": 18,
     "triangles": 98530, "size_mm": [1232, 98, 199], "materials": 7, "aim_m": 0.026, "texture": 8192, "web_mb": 9.9, "zip_mb": 281
+  },
+  {
+    "slug": "pistol-50",
+    "name": "Pistol .50 AE",
+    "kind": ".50 AE gas-operated pistol",
+    "text": "Large blued pistol with a ribbed barrel, slab-sided slide and pebbled grips. Slide, bolt, hammer, safety, trigger and magazine are separate rigged parts. No maker's marks.",
+    "bones": 15,
+    "triangles": 222142, "size_mm": [273, 43, 159], "materials": 8, "aim_m": -0.039, "texture": 4096, "web_mb": 23.8, "zip_mb": 126
+  },
+  {
+    "slug": "revolver-357",
+    "name": "Revolver .357",
+    "kind": ".357 Magnum six-shot revolver",
+    "text": "Stainless double-action revolver with a vented rib and checkered walnut grips. The cylinder swings out; six rounds, six empty cases and a speed loader sit inside on their own bones. No maker's marks.",
+    "bones": 27,
+    "triangles": 170466, "size_mm": [248, 40, 138], "materials": 8, "aim_m": -0.009, "texture": 2048, "web_mb": 13.3, "zip_mb": 64
+  },
+  {
+    "slug": "pdw-46",
+    "name": "PDW 4.6 mm",
+    "kind": "4.6 mm compact submachine gun",
+    "text": "Black polymer gun with a full-length rail, flip-up sights, folding foregrip and sliding stock. Stock, foregrip, bolt, selector and magazine are separate rigged parts. No maker's marks.",
+    "bones": 18,
+    "triangles": 215817, "size_mm": [415, 56, 186], "materials": 7, "aim_m": -0.019, "texture": 4096, "web_mb": 23.0, "zip_mb": 117
+  },
+  {
+    "slug": "pdw-57",
+    "name": "PDW 5.7 mm",
+    "kind": "5.7 mm bullpup submachine gun",
+    "text": "Bullpup with a thumbhole stock and a smoked see-through magazine lying along the top, loaded with cartridges. Magazine, trigger, selector and charging handle are separate rigged parts. No maker's marks.",
+    "bones": 12,
+    "triangles": 259010, "size_mm": [505, 55, 199], "materials": 9, "aim_m": 0.022, "texture": 16384, "web_mb": 21.1, "zip_mb": 169
   }
 ]

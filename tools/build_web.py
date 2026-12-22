@@ -22,6 +22,7 @@ ROOT = Path(__file__).resolve().parents[1]
 slug, fbx, prefix = sys.argv[1:4]
 limit = int(sys.argv[4]) if len(sys.argv) > 4 else 4096
 prefix = Path(prefix)
+ALPHA = {"Glass": 0.25, "Smoke": 0.6}  # see-through materials; the rest are opaque
 
 bpy.ops.wm.read_factory_settings(use_empty=True)
 bpy.ops.import_scene.fbx(filepath=fbx)
@@ -87,6 +88,9 @@ with tempfile.TemporaryDirectory() as tmp:
         normal = add("ShaderNodeNormalMap")
         link(tex["NormalDX"].outputs[0], normal.inputs["Color"])
         link(normal.outputs[0], shader.inputs["Normal"])
+        if name in ALPHA:
+            shader.inputs["Alpha"].default_value = ALPHA[name]
+            mat.surface_render_method = "BLENDED"
 
     points = [o.matrix_world @ Vector(c) for o in meshes for c in o.bound_box]
     size = [max(p[i] for p in points) - min(p[i] for p in points) for i in range(3)]
