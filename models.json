@@ -43,7 +43,7 @@
     "slug": "revolver-357",
     "name": "Revolver .357",
     "kind": ".357 Magnum six-shot revolver",
-    "text": "Stainless double-action revolver with a vented rib and checkered walnut grips. The cylinder swings out; six rounds, six empty cases and a speed loader sit inside on their own bones. No maker's marks.",
+    "text": "Stainless double-action revolver with a vented rib and checkered walnut grips. Cylinder, crane, trigger and hammer are separate rigged parts whose bones sit at the model's origin. Six rounds, six empty cases and a speed loader are inside, on their own bones. No maker's marks.",
     "bones": 27,
     "triangles": 170466, "size_mm": [248, 40, 138], "materials": 8, "aim_m": -0.009, "texture": 2048, "web_mb": 13.3, "zip_mb": 64
   },
