@@ -4,7 +4,7 @@ Free 3D models for games, built with code and textured with PBR maps. Turn them 
 https://lordantonio99.github.io/open-coded-assets/ and download each one from
 [Releases](https://github.com/LordAntonio99/open-coded-assets/releases/latest).
 
-Each ZIP holds the rigged FBX (the katana, the bayonet and the karambit have no bones), the full-size maps and the light, static GLB used on the page.
+Each ZIP holds the rigged FBX (the katana and the knives have no bones; the butterfly knife comes as four parts that turn on their own origins), the full-size maps and the light, static GLB used on the page.
 Units are real-world. Map names include the FBX material they belong to. On the PDW 5.7 mm, make `Smoke` and `Glass`
 see-through (about 60% and 25% opacity).
 Maps are BaseColor (sRGB), NormalDX (DirectX, flip green for Blender or Godot) and ORM (occlusion, roughness, metallic; linear).
