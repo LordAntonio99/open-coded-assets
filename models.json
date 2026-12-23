@@ -70,5 +70,13 @@
     "text": "US service bayonet with a dark, worn blade: saw teeth on the spine, a fuller on one side and the oval wire-cutter hole. Green knurled handle, muzzle ring and pommel latch. Static mesh with one material; no scabbard and no maker's marks.",
     "bones": 0,
     "triangles": 47350, "size_mm": [311, 33, 82], "materials": 1, "aim_m": 0.006, "texture": 4096, "web_mb": 8.1, "zip_mb": 35
+  },
+  {
+    "slug": "karambit",
+    "name": "Karambit",
+    "kind": "Fixed-blade curved knife",
+    "text": "Original design with a long crescent blade, stonewashed steel and a freshly honed edge. Full tang between black layered G10 scales with finger grooves, and a spiked finger ring. Static mesh with one material; no sheath and no maker's marks.",
+    "bones": 0,
+    "triangles": 39762, "size_mm": [209, 18, 109], "materials": 1, "aim_m": -0.04, "texture": 4096, "web_mb": 5.6, "zip_mb": 26
   }
 ]
