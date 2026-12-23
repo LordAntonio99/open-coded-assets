@@ -62,5 +62,13 @@
     "text": "Bullpup with a thumbhole stock and a smoked see-through magazine lying along the top, loaded with cartridges. Magazine, trigger, selector and charging handle are separate rigged parts. No maker's marks.",
     "bones": 12,
     "triangles": 259010, "size_mm": [505, 55, 199], "materials": 9, "aim_m": 0.022, "texture": 16384, "web_mb": 21.1, "zip_mb": 169
+  },
+  {
+    "slug": "m9-bayonet",
+    "name": "M9 Bayonet",
+    "kind": "Bayonet and field knife",
+    "text": "US service bayonet with a dark, worn blade: saw teeth on the spine, a fuller on one side and the oval wire-cutter hole. Green knurled handle, muzzle ring and pommel latch. Static mesh with one material; no scabbard and no maker's marks.",
+    "bones": 0,
+    "triangles": 47350, "size_mm": [311, 33, 82], "materials": 1, "aim_m": 0.006, "texture": 4096, "web_mb": 8.1, "zip_mb": 35
   }
 ]
