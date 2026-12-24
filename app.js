@@ -4,7 +4,7 @@ const number = n => n.toLocaleString('en');
 const viewer = $('viewer'), status = $('status');
 const models = await fetch('models.json').then(r => r.json());
 
-$('rack').append(...models.map(m => {
+const items = models.map(m => {
   const item = document.createElement('li'), link = document.createElement('a'), image = new Image();
   const length = document.createElement('span'), name = document.createElement('strong');
   link.href = '#' + m.slug;
@@ -16,15 +16,19 @@ $('rack').append(...models.map(m => {
   link.append(image, length, name);
   item.append(link);
   return item;
-}));
+});
+const furniture = m => m.group === 'furniture';  // too big to share a scale with the knives
+$('rack').append(...items.filter((_, i) => !furniture(models[i])));
+$('furniture').append(...items.filter((_, i) => furniture(models[i])));
 
 const current = () => models.find(m => '#' + m.slug === location.hash) ?? models[0];
 
 function frame(m) {
   // "auto" leaves room to spin the model in any direction, which makes long guns tiny on a wide stage.
-  const zoom = Math.max(66, Math.min(112, 112 * viewer.clientHeight / viewer.clientWidth));
+  const tall = m.size_mm[2] > m.size_mm[0] * .8;
+  const zoom = tall ? 82 : Math.max(66, Math.min(112, 112 * viewer.clientHeight / viewer.clientWidth));
   viewer.cameraOrbit = `24deg 78deg ${zoom}%`;
-  viewer.cameraTarget = `auto ${m.aim_m}m auto`;
+  viewer.cameraTarget = tall ? 'auto auto auto' : `auto ${m.aim_m}m auto`;
   viewer.fieldOfView = 'auto';
 }
 
@@ -50,7 +54,7 @@ function show() {
   }));
   $('download').href = RELEASES + m.slug + '.zip';
   $('download').textContent = `Download ${m.name} (${m.zip_mb} MB)`;
-  for (const link of $('rack').querySelectorAll('a')) {
+  for (const link of document.querySelectorAll('.rack a')) {
     link.toggleAttribute('aria-current', link.hash === '#' + m.slug);
   }
   status.textContent = `Loading ${m.name}, ${m.web_mb} MB…`;

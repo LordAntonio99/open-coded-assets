@@ -86,5 +86,32 @@
     "text": "Original design with a sweeping scimitar blade: dark stonewashed flats, a satin grind and a hooked tang. Worn black handles with brushed steel inlays, bronze washers and a T-latch. Blade, both handles and latch are separate parts whose origins sit on their hinges, so it folds shut. No bones and no maker's marks.",
     "bones": 0,
     "triangles": 93612, "size_mm": [273, 13, 85], "materials": 1, "aim_m": -0.001, "texture": 4096, "web_mb": 11.1, "zip_mb": 53
+  },
+  {
+    "slug": "hospital-bed-a",
+    "name": "Hospital Bed A: Dried Blood",
+    "group": "furniture",
+    "kind": "Crank hospital bed, days after",
+    "text": "Flat crank bed with the blue sheet dragged down to the foot. Dried blood, sweat rings and a hand print; saline bag half full on the drip pole. One barred side rail is up and the other folded down. Static mesh, rails fixed in place; no bones and no brands.",
+    "bones": 0,
+    "triangles": 107569, "size_mm": [2253, 1274, 2002], "materials": 3, "aim_m": 0.594, "texture": 4096, "web_mb": 13.1, "zip_mb": 92
+  },
+  {
+    "slug": "hospital-bed-b",
+    "name": "Hospital Bed B: Fresh Blood",
+    "group": "furniture",
+    "kind": "Crank hospital bed, just used",
+    "text": "Backrest raised, blue linen soaked and spattered, the sheet sliding off the folded rail. A nearly empty blood bag hangs from the pole and its line trails on the floor. Static mesh, rails fixed in place; no bones and no brands.",
+    "bones": 0,
+    "triangles": 108130, "size_mm": [2253, 1271, 2004], "materials": 3, "aim_m": 0.55, "texture": 4096, "web_mb": 13.7, "zip_mb": 94
+  },
+  {
+    "slug": "hospital-bed-c",
+    "name": "Hospital Bed C: Abandoned",
+    "group": "furniture",
+    "kind": "Crank hospital bed, years on",
+    "text": "Bare striped mattress knocked askew under a crumpled blue sheet, with damp, mould, rust and old blood. One side rail sags with a bar missing; the drip pole is bent and its bag has dried out. Static mesh, rails fixed in place; no bones and no brands.",
+    "bones": 0,
+    "triangles": 90574, "size_mm": [2277, 1389, 2013], "materials": 3, "aim_m": 0.647, "texture": 4096, "web_mb": 13.3, "zip_mb": 85
   }
 ]

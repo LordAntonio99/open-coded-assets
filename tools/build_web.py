@@ -2,8 +2,9 @@
 
 Prints the measured numbers to copy into models.json; tools/check.py compares them.
 
-python tools/build_web.py <slug> <fbx> <texture prefix> [max texture size]
-Needs bpy 4.4, Pillow. Maps are <prefix><Material>_{BaseColor,NormalDX,ORM}.
+python tools/build_web.py <slug> <fbx> <texture prefix> [max texture size] [extra file for the ZIP...]
+Needs bpy 4.4, Pillow. Maps are <prefix><Material>_{BaseColor,NormalDX,ORM}; a material with only a BaseColor
+is clear plastic, with its opacity in the alpha channel.
 """
 import json
 import math
@@ -42,17 +43,18 @@ group = bpy.data.node_groups.new("glTF Material Output", "ShaderNodeTree")  # na
 group.interface.new_socket("Occlusion", in_out="INPUT", socket_type="NodeSocketFloat")
 
 largest = 0
-sources = [Path(fbx)]
+sources = [Path(fbx), *map(Path, sys.argv[5:])]
 with tempfile.TemporaryDirectory() as tmp:
     used = {s.material for o in meshes for s in o.material_slots if s.material}
     for mat in used:
-        name = mat.name.split(".")[0].removeprefix("M_")
+        name = mat.name.split(".")[0].removeprefix("M_").removeprefix("Cama_")
         maps = {}
-        for kind in ("BaseColor", "NormalDX", "ORM"):
+        plastic = not list(prefix.parent.glob(f"{prefix.name}{name}_ORM.*"))
+        for kind in ("BaseColor",) if plastic else ("BaseColor", "NormalDX", "ORM"):
             hits = [p for p in prefix.parent.glob(f"{prefix.name}{name}_{kind}.*") if p.suffix in (".png", ".jpg")]
             assert len(hits) == 1, f"{slug}: {name} {kind} -> {hits}"
             sources.append(hits[0])
-            image = Image.open(hits[0]).convert("RGB")
+            image = Image.open(hits[0]).convert("RGBA" if plastic else "RGB")
             largest = max(largest, *image.size)
             image.thumbnail((limit, limit), Image.LANCZOS)
             if kind == "NormalDX":  # glTF wants OpenGL normals
@@ -78,6 +80,12 @@ with tempfile.TemporaryDirectory() as tmp:
             tex[kind] = add("ShaderNodeTexImage")
             tex[kind].image = image
         link(tex["BaseColor"].outputs[0], shader.inputs["Base Color"])
+        if plastic:
+            assert Image.open(sources[-1]).mode == "RGBA", f"{slug}: {name} has no ORM and no alpha"
+            link(tex["BaseColor"].outputs[1], shader.inputs["Alpha"])
+            shader.inputs["Roughness"].default_value = 0.1
+            mat.surface_render_method = "BLENDED"
+            continue
         split = add("ShaderNodeSeparateColor")
         link(tex["ORM"].outputs[0], split.inputs[0])
         link(split.outputs[1], shader.inputs["Roughness"])
