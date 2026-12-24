@@ -47,7 +47,7 @@ sources = [Path(fbx), *map(Path, sys.argv[5:])]
 with tempfile.TemporaryDirectory() as tmp:
     used = {s.material for o in meshes for s in o.material_slots if s.material}
     for mat in used:
-        name = mat.name.split(".")[0].removeprefix("M_").removeprefix("Cama_")
+        name = mat.name.split(".")[0].removeprefix("M_").removeprefix("Cama_").removeprefix(prefix.name)
         maps = {}
         plastic = not list(prefix.parent.glob(f"{prefix.name}{name}_ORM.*"))
         for kind in ("BaseColor",) if plastic else ("BaseColor", "NormalDX", "ORM"):

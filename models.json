@@ -113,5 +113,32 @@
     "text": "Bare striped mattress knocked askew under a crumpled blue sheet, with damp, mould, rust and old blood. One side rail sags with a bar missing; the drip pole is bent and its bag has dried out. Static mesh, rails fixed in place; no bones and no brands.",
     "bones": 0,
     "triangles": 90574, "size_mm": [2277, 1389, 2013], "materials": 3, "aim_m": 0.647, "texture": 4096, "web_mb": 13.3, "zip_mb": 85
+  },
+  {
+    "slug": "iron-lung",
+    "name": "Iron Lung",
+    "group": "furniture",
+    "kind": "Tank respirator, 1950s style",
+    "text": "Enamelled tank left open with its cot pulled out and a bloody sheet snagged on the rim. Bloody hands on the inside of the windows, one of them cracked. Port covers, pressure gauge, leather bellows, motor and control box. Static mesh, nothing opens; no bones and no brands.",
+    "bones": 0,
+    "triangles": 134378, "size_mm": [3087, 1302, 1699], "materials": 4, "aim_m": 0.901, "texture": 4096, "web_mb": 22.6, "zip_mb": 140
+  },
+  {
+    "slug": "restraint-chair",
+    "name": "Restraint Chair",
+    "group": "furniture",
+    "kind": "Asylum chair, bolted down",
+    "text": "Oak frame with buttoned leather, a head ring and straps for wrists, waist, chest and ankles. Soaked seat, blood under the wrist cuffs and nail scratches along the arms. Static mesh, straps fixed in place; no bones and no brands.",
+    "bones": 0,
+    "triangles": 83720, "size_mm": [1120, 701, 1373], "materials": 1, "aim_m": 0.503, "texture": 4096, "web_mb": 12.0, "zip_mb": 73
+  },
+  {
+    "slug": "autopsy-table",
+    "name": "Autopsy Table",
+    "group": "furniture",
+    "kind": "Pedestal table, just used",
+    "text": "Stainless steel pedestal table with four perforated grilles, one lifted out of place. Blood runs to the drain and the sink is full of stained water. Lever tap, hand spray, cutting board and head block. Static mesh; no bones and no brands.",
+    "bones": 0,
+    "triangles": 48870, "size_mm": [2337, 822, 1318], "materials": 2, "aim_m": 0.927, "texture": 4096, "web_mb": 9.1, "zip_mb": 74
   }
 ]

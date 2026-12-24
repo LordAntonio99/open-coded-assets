@@ -25,8 +25,8 @@ const current = () => models.find(m => '#' + m.slug === location.hash) ?? models
 
 function frame(m) {
   // "auto" leaves room to spin the model in any direction, which makes long guns tiny on a wide stage.
-  const tall = m.size_mm[2] > m.size_mm[0] * .8;
-  const zoom = tall ? 82 : Math.max(66, Math.min(112, 112 * viewer.clientHeight / viewer.clientWidth));
+  const tall = furniture(m) || m.size_mm[2] > m.size_mm[0] * .8;
+  const zoom = furniture(m) ? 100 : tall ? 82 : Math.max(66, Math.min(112, 112 * viewer.clientHeight / viewer.clientWidth));
   viewer.cameraOrbit = `24deg 78deg ${zoom}%`;
   viewer.cameraTarget = tall ? 'auto auto auto' : `auto ${m.aim_m}m auto`;
   viewer.fieldOfView = 'auto';
