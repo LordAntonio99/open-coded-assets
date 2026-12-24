@@ -5,6 +5,10 @@ Prints the measured numbers to copy into models.json; tools/check.py compares th
 python tools/build_web.py <slug> <fbx> <texture prefix> [max texture size] [extra file for the ZIP...]
 Needs bpy 4.4, Pillow. Maps are <prefix><Material>_{BaseColor,NormalDX,ORM}; a material with only a BaseColor
 is clear plastic, with its opacity in the alpha channel.
+
+The page shows the model from -Y. These change only the GLB and the picture, never the FBX in the ZIP:
+--turn=x,y,z                      degrees, for models that face another way or lie flat
+--pose=bone:x,y,z[:dx,dy,dz]      degrees and millimetres on the world axes; repeat it for each bone
 """
 import json
 import math
@@ -16,21 +20,50 @@ from pathlib import Path
 
 import bpy
 from PIL import Image, ImageOps
-from mathutils import Vector
+from mathutils import Euler, Matrix, Vector
 
 Image.MAX_IMAGE_PIXELS = None
 ROOT = Path(__file__).resolve().parents[1]
-slug, fbx, prefix = sys.argv[1:4]
-limit = int(sys.argv[4]) if len(sys.argv) > 4 else 4096
+args = [a for a in sys.argv[1:] if not a.startswith("--")]
+options = [a[2:].split("=", 1) for a in sys.argv[1:] if a.startswith("--")]
+assert {k for k, _ in options} <= {"turn", "pose"}, options
+slug, fbx, prefix = args[:3]
+limit = int(args[3]) if len(args) > 3 else 4096
 prefix = Path(prefix)
 ALPHA = {"Glass": 0.25, "Smoke": 0.6}  # see-through materials; the rest are opaque
 
 bpy.ops.wm.read_factory_settings(use_empty=True)
 bpy.ops.import_scene.fbx(filepath=fbx)
 
+
+
+def numbers(text):
+    return [float(v) for v in text.split(",")]
+
+
+def rotation(text):
+    return Euler([math.radians(v) for v in numbers(text)]).to_matrix().to_4x4()
+
+
+for value in (v for k, v in options if k == "pose"):
+    name, angles, *move = value.split(":")
+    rig = next(o for o in bpy.data.objects if o.type == "ARMATURE")
+    bone = rig.pose.bones[name]
+    world = rig.matrix_world @ bone.matrix
+    move = Vector(numbers(move[0])) / 1000 if move else Vector()
+    pivot = world.translation
+    bone.matrix = rig.matrix_world.inverted() @ (
+        Matrix.Translation(pivot + move) @ rotation(angles) @ Matrix.Translation(-pivot) @ world)
+    bpy.context.view_layer.update()
+
 meshes = [o for o in bpy.data.objects if o.type == "MESH" and not o.name.startswith("UCX_")]
-for o in meshes:  # the viewer shows the rest pose, so the skeleton is only weight
-    world = o.matrix_world.copy()
+turn = rotation(dict(options).get("turn", "0,0,0"))
+for o in meshes:  # the viewer never moves the bones, so the skeleton is only weight
+    if any(k == "pose" for k, _ in options):
+        bpy.context.view_layer.objects.active = o
+        for m in [m.name for m in o.modifiers if m.type == "ARMATURE"]:
+            bpy.ops.object.modifier_apply(modifier=m)
+    world = turn @ o.matrix_world
     o.modifiers.clear()
     o.vertex_groups.clear()
     o.parent = None
@@ -43,7 +76,7 @@ group = bpy.data.node_groups.new("glTF Material Output", "ShaderNodeTree")  # na
 group.interface.new_socket("Occlusion", in_out="INPUT", socket_type="NodeSocketFloat")
 
 largest = 0
-sources = [Path(fbx), *map(Path, sys.argv[5:])]
+sources = [Path(fbx), *map(Path, args[4:])]
 with tempfile.TemporaryDirectory() as tmp:
     used = {s.material for o in meshes for s in o.material_slots if s.material}
     for mat in used:
@@ -109,7 +142,7 @@ with tempfile.TemporaryDirectory() as tmp:
     # Height of the model at mid-length: the centre of a rifle's bounds is empty air under the barrel.
     middle = (max(p[0] for p in points) + min(p[0] for p in points)) / 2
     corners = [o.matrix_world @ v.co for o in meshes for v in o.data.vertices]
-    aim = statistics.median(p[2] for p in corners if abs(p[0] - middle) < size[0] * .02)
+    aim = statistics.median([p[2] for p in corners if abs(p[0] - middle) < size[0] * .02] or [p[2] for p in corners])
 
     target = ROOT / "models" / f"{slug}.glb"
     bpy.ops.export_scene.gltf(filepath=str(target), export_format="GLB", export_image_format="AUTO",
@@ -136,13 +169,12 @@ with tempfile.TemporaryDirectory() as tmp:
     scene.cycles.samples = 48
     scene.render.film_transparent = True
     scene.view_settings.view_transform = "Standard"
-    scene.render.resolution_x = 1400
-    scene.render.resolution_y = round(1400 * size[2] / size[0])
+    scene.render.resolution_x, scene.render.resolution_y = (round(1400 * v / max(size[0], size[2])) for v in (size[0], size[2]))
     scene.render.filepath = str(Path(tmp) / "side.png")
     bpy.ops.render.render(write_still=True)
     Image.open(scene.render.filepath).save(target.with_suffix(".webp"), quality=86)
 
-assert 0.1 < max(size) < 5, f"{slug}: odd scale, {size} m"
+assert 0.01 < max(size) < 5, f"{slug}: odd scale, {size} m"
 
 package = ROOT / "dist" / f"{slug}.zip"
 package.parent.mkdir(exist_ok=True)

@@ -17,17 +17,17 @@ const items = models.map(m => {
   item.append(link);
   return item;
 });
-const furniture = m => m.group === 'furniture';  // too big to share a scale with the knives
-$('rack').append(...items.filter((_, i) => !furniture(models[i])));
-$('furniture').append(...items.filter((_, i) => furniture(models[i])));
+for (const id of ['rack', 'small', 'furniture']) {  // each list has its own scale: a ring vanishes beside a rifle
+  $(id).append(...items.filter((_, i) => (models[i].group ?? 'rack') === id));
+}
 
 const current = () => models.find(m => '#' + m.slug === location.hash) ?? models[0];
 
 function frame(m) {
   // "auto" leaves room to spin the model in any direction, which makes long guns tiny on a wide stage.
-  const tall = furniture(m) || m.size_mm[2] > m.size_mm[0] * .8;
-  const zoom = furniture(m) ? 100 : tall ? 82 : Math.max(66, Math.min(112, 112 * viewer.clientHeight / viewer.clientWidth));
-  viewer.cameraOrbit = `24deg 78deg ${zoom}%`;
+  const tall = m.group || m.size_mm[2] > m.size_mm[0] * .8;
+  const zoom = m.group ? 100 : tall ? 82 : Math.max(66, Math.min(112, 112 * viewer.clientHeight / viewer.clientWidth));
+  viewer.cameraOrbit = `24deg ${m.tilt ?? 78}deg ${zoom}%`;
   viewer.cameraTarget = tall ? 'auto auto auto' : `auto ${m.aim_m}m auto`;
   viewer.fieldOfView = 'auto';
 }

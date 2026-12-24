@@ -4,12 +4,14 @@ Free 3D models for games, built with code and textured with PBR maps. Turn them 
 https://lordantonio99.github.io/open-coded-assets/ and download each one from
 [Releases](https://github.com/LordAntonio99/open-coded-assets/releases/latest).
 
-Each ZIP holds the rigged FBX (the katana, the knives and the hospital furniture have no bones; the butterfly knife comes as four parts that turn on their own origins), the full-size maps and the light, static GLB used on the page.
+Each ZIP holds the rigged FBX (only the guns and the medkit have bones; the butterfly knife comes as four parts that turn on their own origins), the full-size maps and the light, static GLB used on the page.
 Units are real-world. Map names include the FBX material they belong to. On the PDW 5.7 mm, make `Smoke` and `Glass`
 see-through (about 60% and 25% opacity). On the hospital beds, `Estructura` is the frame, `Tela` the linen (make it
 two-sided) and `Suero` the drip, whose BaseColor carries opacity in its alpha. `Cama_Trama_NormalDX` is a weave to tile
 over the linen, about every 32 mm. On the iron lung, `Vidrio` is the glass, with opacity in its BaseColor alpha, and
-`Sabana` the linen (two-sided, same weave). The `UCX_` boxes in the furniture FBX are collision for Unreal.
+`Sabana` the linen (two-sided, same weave). On the pocket watch, `Vidrio` is the crystal, also with opacity in its alpha.
+In the medkit, turn the `Tapa` bone about the hinge to open the lid (up to 180°) and slide `Cursor1` and `Cursor2` back along
+the zip; `SM_Botiquin` is the closed pouch alone, for dropping in a level. The `UCX_` boxes in the furniture and container FBX are collision for Unreal.
 Maps are BaseColor (sRGB), NormalDX (DirectX, flip green for Blender or Godot) and ORM (occlusion, roughness, metallic; linear).
 
 ## Licence
@@ -24,4 +26,5 @@ printable or working parts. The models were built with Python scripts written wi
 
 1. `python tools/build_web.py <slug> <file.fbx> <texture prefix>` (needs bpy 4.4 and Pillow).
 2. Add the entry to `models.json` with the numbers it prints, then run `python tools/check.py`.
+   `--turn` and `--pose` turn or open the model for the page only.
 3. Upload `dist/<slug>.zip` to a release.

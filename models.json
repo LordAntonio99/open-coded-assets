@@ -140,5 +140,87 @@
     "text": "Stainless steel pedestal table with four perforated grilles, one lifted out of place. Blood runs to the drain and the sink is full of stained water. Lever tap, hand spray, cutting board and head block. Static mesh; no bones and no brands.",
     "bones": 0,
     "triangles": 48870, "size_mm": [2337, 822, 1318], "materials": 2, "aim_m": 0.927, "texture": 4096, "web_mb": 9.1, "zip_mb": 74
+  },
+  {
+    "slug": "medkit",
+    "name": "Medkit",
+    "group": "small",
+    "kind": "Zipped first aid pouch, fully packed",
+    "text": "Worn red cordura pouch with a two-way zip, shown open. The lid, both zip pulls and every item sit on their own bones, ready for a healing animation: two bandages, pressure dressing, gauze, pill blister, shears with a moving blade, tape, antiseptic bottle and tourniquet. The FBX rests closed (242 × 167 × 97 mm); the loose items also come as separate files. Spanish labels, no brands.",
+    "bones": 14,
+    "tilt": 55,
+    "triangles": 95808, "size_mm": [249, 231, 193], "materials": 2, "aim_m": 0.04, "texture": 4096, "web_mb": 20.4, "zip_mb": 134
+  },
+  {
+    "slug": "bandage",
+    "name": "Crepe Bandage",
+    "group": "small",
+    "kind": "Rolled elastic bandage",
+    "text": "Used crepe roll with its loose end trailing and a metal clip. Static mesh with one material; no brands.",
+    "bones": 0,
+    "triangles": 9880, "size_mm": [101, 94, 54], "materials": 1, "aim_m": 0.028, "texture": 2048, "web_mb": 2.0, "zip_mb": 14
+  },
+  {
+    "slug": "pocket-watch",
+    "name": "Pocket Watch",
+    "group": "small",
+    "kind": "Gold open-face watch with chain",
+    "text": "Worn gold case with a coin edge, Roman numerals, small seconds dial and a cracked crystal. Chain and T-bar are modelled link by link. Static mesh; the hands do not move. The maker on the dial is made up.",
+    "bones": 0,
+    "triangles": 17884, "size_mm": [60, 12, 89], "materials": 2, "aim_m": 0.022, "texture": 4096, "web_mb": 1.5, "zip_mb": 20
+  },
+  {
+    "slug": "signet-ring",
+    "name": "Signet Ring",
+    "group": "small",
+    "kind": "Gold ring with initial",
+    "text": "Heavy gold signet engraved with a V over a laurel branch, with old dirt in the cuts. Static mesh with one material.",
+    "bones": 0,
+    "triangles": 5632, "size_mm": [21, 22, 13], "materials": 1, "aim_m": 0.01, "texture": 4096, "web_mb": 0.5, "zip_mb": 10
+  },
+  {
+    "slug": "silver-lighter",
+    "name": "Silver Lighter",
+    "group": "small",
+    "kind": "Engraved flip-top lighter",
+    "text": "Tarnished silver case engraved with scrolls and initials, hinge on the side. Static mesh, closed: the lid does not open. No brands.",
+    "bones": 0,
+    "triangles": 1736, "size_mm": [40, 13, 57], "materials": 1, "aim_m": 0.01, "texture": 4096, "web_mb": 0.7, "zip_mb": 12
+  },
+  {
+    "slug": "dog-tags",
+    "name": "Dog Tags",
+    "group": "small",
+    "kind": "Two stamped tags on a ball chain",
+    "text": "Steel tags with rolled edges and raised lettering, on ball chains modelled bead by bead. The name and number are made up. Static mesh with one material.",
+    "bones": 0,
+    "triangles": 18652, "size_mm": [97, 8, 76], "materials": 1, "aim_m": -0.006, "texture": 4096, "web_mb": 1.7, "zip_mb": 22
+  },
+  {
+    "slug": "ammo-crate",
+    "name": "Ammo Crate",
+    "group": "furniture",
+    "kind": "Wooden army crate",
+    "text": "Green painted planks with worn stencils in Spanish, steel straps and latches, and rope handles. Static mesh, closed: the lid does not open. No brands.",
+    "bones": 0,
+    "triangles": 14208, "size_mm": [709, 405, 351], "materials": 1, "aim_m": 0.214, "texture": 4096, "web_mb": 7.1, "zip_mb": 52
+  },
+  {
+    "slug": "metal-locker",
+    "name": "Metal Locker",
+    "group": "furniture",
+    "kind": "Double steel locker",
+    "text": "Pale green sheet steel eaten by rust, with louvres, number plates and recessed handles. Static mesh, closed: the doors do not open. No brands.",
+    "bones": 0,
+    "triangles": 30088, "size_mm": [600, 539, 1800], "materials": 1, "aim_m": 0.934, "texture": 4096, "web_mb": 5.2, "zip_mb": 37
+  },
+  {
+    "slug": "medical-case",
+    "name": "Medical Case",
+    "group": "furniture",
+    "kind": "Enamelled first aid case",
+    "text": "Cream enamel chipped down to rust, with steel corners, two latches and a carrying handle. Green cross and a label in Spanish. Static mesh, closed: the lid does not open. No brands.",
+    "bones": 0,
+    "triangles": 11898, "size_mm": [500, 359, 298], "materials": 1, "aim_m": 0.281, "texture": 4096, "web_mb": 3.1, "zip_mb": 24
   }
 ]

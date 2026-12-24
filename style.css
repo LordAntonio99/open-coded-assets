@@ -32,6 +32,7 @@ dt { color: var(--soft); }
 nav { --scale: .022vw; margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--line); }
 h2 { font-size: 1rem; font-weight: 600; }
 .rack { list-style: none; padding: 0; margin-top: 12px; display: flex; flex-wrap: wrap; gap: 16px clamp(16px, 2.5vw, 40px); align-items: end; }
+#small { --scale: .1vw; }
 #furniture { --scale: .012vw; }
 .rack + h2 { margin-top: 32px; }
 .rack a { display: block; padding: 8px 0; text-decoration: none; }
@@ -51,5 +52,6 @@ footer { margin-top: 32px; font-size: .875rem; color: var(--soft); max-width: 70
   header p:not(.brand) { order: 1; width: 100%; }
   #reset { right: 16px; }
   nav { --scale: .072vw; }
+  #small { --scale: .24vw; }
   #furniture { --scale: .019vw; }
 }
