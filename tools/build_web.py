@@ -141,7 +141,7 @@ with tempfile.TemporaryDirectory() as tmp:
             shader.inputs["Alpha"].default_value = ALPHA[name]
             mat.surface_render_method = "BLENDED"
 
-    points = [o.matrix_world @ Vector(c) for o in meshes for c in o.bound_box]
+    points = [o.matrix_world @ v.co for o in meshes for v in o.data.vertices]  # bound_box grows when turned
     size = [max(p[i] for p in points) - min(p[i] for p in points) for i in range(3)]
     for o in meshes:
         o.data.calc_loop_triangles()
@@ -149,8 +149,7 @@ with tempfile.TemporaryDirectory() as tmp:
 
     # Height of the model at mid-length: the centre of a rifle's bounds is empty air under the barrel.
     middle = (max(p[0] for p in points) + min(p[0] for p in points)) / 2
-    corners = [o.matrix_world @ v.co for o in meshes for v in o.data.vertices]
-    aim = statistics.median([p[2] for p in corners if abs(p[0] - middle) < size[0] * .02] or [p[2] for p in corners])
+    aim = statistics.median([p[2] for p in points if abs(p[0] - middle) < size[0] * .02] or [p[2] for p in points])
 
     target = ROOT / "models" / f"{slug}.glb"
     bpy.ops.export_scene.gltf(filepath=str(target), export_format="GLB", export_image_format="AUTO",

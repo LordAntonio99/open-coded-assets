@@ -285,5 +285,68 @@
     "text": "The wooden crutch broken across both staves, with long pale splinters and blood on the break. Two halves in one static mesh, laid flat on the floor; no bones and no brands.",
     "bones": 0,
     "triangles": 22180, "size_mm": [1536, 78, 570], "materials": 1, "aim_m": -0.094, "texture": 4096, "web_mb": 9.1, "zip_mb": 54
+  },
+  {
+    "slug": "dead-aspidistra",
+    "name": "Dead Aspidistra",
+    "group": "furniture",
+    "kind": "Dried-out potted plant",
+    "text": "Clay pot and saucer with salt crust and a chipped rim. Long leaves gone brown, torn and drooping, some fallen on the floor. Static mesh; leaves are cut-out cards. No bones and no brands.",
+    "bones": 0,
+    "triangles": 25560, "size_mm": [954, 866, 774], "materials": 2, "aim_m": 0.171, "texture": 4096, "web_mb": 18.0, "zip_mb": 111
+  },
+  {
+    "slug": "broken-flowerpot",
+    "name": "Broken Flowerpot",
+    "group": "furniture",
+    "kind": "Tipped over and smashed",
+    "text": "Clay pot on its side with a jagged break, shards around it, spilled soil and the root ball still attached to a dead rubber plant. Blood smeared on the clay. Static mesh, posed as it rests on the floor; no bones and no brands.",
+    "bones": 0,
+    "triangles": 56942, "size_mm": [926, 995, 409], "materials": 2, "aim_m": 0.019, "texture": 4096, "web_mb": 20.4, "zip_mb": 120
+  },
+  {
+    "slug": "stone-urn",
+    "name": "Stone Urn",
+    "group": "furniture",
+    "kind": "Cast-stone garden urn",
+    "text": "Fluted urn on a square plinth, with moss, black streaks and a dead shrub. A bloody handprint runs down the front. Static mesh; no bones and no brands.",
+    "bones": 0,
+    "triangles": 54634, "size_mm": [960, 964, 1155], "materials": 2, "aim_m": 0.589, "texture": 4096, "web_mb": 20.9, "zip_mb": 121
+  },
+  {
+    "slug": "rotten-planter",
+    "name": "Rotten Planter",
+    "group": "furniture",
+    "kind": "Wooden trough, falling apart",
+    "text": "Grey, rotten boards held by rusted straps. One board has dropped and the soil spills out. Dry grass, bare twigs and withered ivy over the edge. Static mesh; no bones and no brands.",
+    "bones": 0,
+    "triangles": 60626, "size_mm": [1263, 882, 607], "materials": 2, "aim_m": 0.341, "texture": 4096, "web_mb": 20.3, "zip_mb": 125
+  },
+  {
+    "slug": "fern-stand",
+    "name": "Fern Stand",
+    "group": "furniture",
+    "kind": "Wrought-iron plant stand",
+    "text": "Rusted scrollwork stand with a green glazed pot and a dried fern hanging over the sides. Static mesh; the fronds are cut-out cards. No bones and no brands.",
+    "bones": 0,
+    "triangles": 39904, "size_mm": [1012, 976, 1151], "materials": 2, "aim_m": 0.792, "texture": 4096, "web_mb": 15.5, "zip_mb": 97
+  },
+  {
+    "slug": "withered-roses",
+    "name": "Withered Roses",
+    "group": "furniture",
+    "kind": "Vase of dead flowers",
+    "text": "White earthenware vase with a worn blue band, red and cream roses drooping on their stems and petals fallen around it. Static mesh, meant for a table or counter; no bones and no brands.",
+    "bones": 0,
+    "triangles": 27008, "size_mm": [502, 583, 632], "materials": 2, "aim_m": 0.253, "texture": 4096, "web_mb": 12.1, "zip_mb": 79
+  },
+  {
+    "slug": "funeral-wreath",
+    "name": "Funeral Wreath",
+    "group": "furniture",
+    "kind": "Laurel wreath on an easel",
+    "text": "Dry laurel with dead roses and chrysanthemums on a rusted easel. Purple ribbon with worn gold letters in Spanish: “No te olvidamos”, we will not forget you. Static mesh; no bones and no brands.",
+    "bones": 0,
+    "triangles": 41250, "size_mm": [860, 727, 1194], "materials": 2, "aim_m": 0.542, "texture": 4096, "web_mb": 17.0, "zip_mb": 100
   }
 ]
