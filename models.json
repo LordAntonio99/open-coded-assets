@@ -222,5 +222,68 @@
     "text": "Cream enamel chipped down to rust, with steel corners, two latches and a carrying handle. Green cross and a label in Spanish. Static mesh, closed: the lid does not open. No brands.",
     "bones": 0,
     "triangles": 11898, "size_mm": [500, 359, 298], "materials": 1, "aim_m": 0.281, "texture": 4096, "web_mb": 3.1, "zip_mb": 24
+  },
+  {
+    "slug": "wheelchair-folding",
+    "name": "Folding Wheelchair",
+    "group": "furniture",
+    "kind": "Chromed ward wheelchair",
+    "text": "Chromed tube frame with green vinyl, spoked wheels and drop-down footrests, one of them folded up. Blood soaked into the seat and back, finger smears and rust in the joints. Static mesh, wheels fixed in place; no bones and no brands.",
+    "bones": 0,
+    "triangles": 54612, "size_mm": [1117, 685, 950], "materials": 2, "aim_m": 0.448, "texture": 4096, "web_mb": 13.3, "zip_mb": 90
+  },
+  {
+    "slug": "wheelchair-antique",
+    "name": "Antique Wheelchair",
+    "group": "furniture",
+    "kind": "Oak and cane sanatorium chair",
+    "text": "High-backed 1930s chair in oak with woven cane panels, one of them torn through. Leather straps on the armrests, thin rubber tyres and old blood down the back. Static mesh, wheels fixed in place; no bones and no brands.",
+    "bones": 0,
+    "triangles": 47642, "size_mm": [1100, 753, 1224], "materials": 3, "aim_m": 0.732, "texture": 4096, "web_mb": 25.4, "zip_mb": 154
+  },
+  {
+    "slug": "wheelchair-wrecked",
+    "name": "Wrecked Wheelchair",
+    "group": "furniture",
+    "kind": "Tipped over and left to rust",
+    "text": "The folding wheelchair on its side, short of a wheel, an armrest and a footrest. The wheel left is buckled with broken spokes, and the vinyl hangs in rags. Static mesh, posed as it rests on the floor; no bones and no brands.",
+    "bones": 0,
+    "triangles": 35496, "size_mm": [1149, 950, 644], "materials": 2, "aim_m": 0.072, "texture": 4096, "web_mb": 12.6, "zip_mb": 82
+  },
+  {
+    "slug": "crutch-wood",
+    "name": "Wooden Crutch",
+    "group": "furniture",
+    "kind": "Ash underarm crutch",
+    "text": "Varnished ash with wing nuts and a rubber tip. The underarm pad is wrapped in gauze, stained and coming loose. Static mesh, height fixed; no bones and no brands.",
+    "bones": 0,
+    "triangles": 14500, "size_mm": [206, 71, 1315], "materials": 1, "aim_m": 0.795, "texture": 4096, "web_mb": 3.5, "zip_mb": 20
+  },
+  {
+    "slug": "crutch-aluminium",
+    "name": "Aluminium Crutch",
+    "group": "furniture",
+    "kind": "Adjustable underarm crutch",
+    "text": "Bent aluminium tube with foam pad and grip, press-button height holes and a worn label in Spanish. Blood run down from the handle. Static mesh, height fixed; no bones and no brands.",
+    "bones": 0,
+    "triangles": 8546, "size_mm": [206, 52, 1288], "materials": 1, "aim_m": 0.212, "texture": 4096, "web_mb": 2.6, "zip_mb": 17
+  },
+  {
+    "slug": "crutch-forearm",
+    "name": "Forearm Crutch",
+    "group": "furniture",
+    "kind": "Elbow crutch with open cuff",
+    "text": "Aluminium tube with a moulded grey cuff and ribbed grip, adjustment holes and a rubber tip. Bloody hand marks on the grip. Static mesh, height fixed; no bones and no brands.",
+    "bones": 0,
+    "triangles": 7042, "size_mm": [194, 101, 1008], "materials": 1, "aim_m": 0.754, "texture": 4096, "web_mb": 3.7, "zip_mb": 26
+  },
+  {
+    "slug": "crutch-broken",
+    "name": "Broken Crutch",
+    "group": "furniture",
+    "kind": "Wooden crutch, snapped in two",
+    "text": "The wooden crutch broken across both staves, with long pale splinters and blood on the break. Two halves in one static mesh, laid flat on the floor; no bones and no brands.",
+    "bones": 0,
+    "triangles": 22180, "size_mm": [1536, 78, 570], "materials": 1, "aim_m": -0.094, "texture": 4096, "web_mb": 9.1, "zip_mb": 54
   }
 ]

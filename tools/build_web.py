@@ -4,7 +4,7 @@ Prints the measured numbers to copy into models.json; tools/check.py compares th
 
 python tools/build_web.py <slug> <fbx> <texture prefix> [max texture size] [extra file for the ZIP...]
 Needs bpy 4.4, Pillow. Maps are <prefix><Material>_{BaseColor,NormalDX,ORM}; a material with only a BaseColor
-is clear plastic, with its opacity in the alpha channel.
+is clear plastic, with its opacity in the alpha channel. With all three maps, that alpha cuts holes (cane, mesh).
 
 The page shows the model from -Y. These change only the GLB and the picture, never the FBX in the ZIP:
 --turn=x,y,z                      degrees, for models that face another way or lie flat
@@ -87,7 +87,10 @@ with tempfile.TemporaryDirectory() as tmp:
             hits = [p for p in prefix.parent.glob(f"{prefix.name}{name}_{kind}.*") if p.suffix in (".png", ".jpg")]
             assert len(hits) == 1, f"{slug}: {name} {kind} -> {hits}"
             sources.append(hits[0])
-            image = Image.open(hits[0]).convert("RGBA" if plastic else "RGB")
+            image = Image.open(hits[0])
+            if kind == "BaseColor":
+                cutout = not plastic and image.mode == "RGBA" and image.getextrema()[3][0] < 128
+            image = image.convert("RGBA" if plastic or (cutout and kind == "BaseColor") else "RGB")
             largest = max(largest, *image.size)
             image.thumbnail((limit, limit), Image.LANCZOS)
             if kind == "NormalDX":  # glTF wants OpenGL normals
@@ -129,6 +132,11 @@ with tempfile.TemporaryDirectory() as tmp:
         normal = add("ShaderNodeNormalMap")
         link(tex["NormalDX"].outputs[0], normal.inputs["Color"])
         link(normal.outputs[0], shader.inputs["Normal"])
+        if cutout:  # the exporter reads a rounded alpha as a mask cut at 0.5
+            edge = add("ShaderNodeMath")
+            edge.operation = "ROUND"
+            link(tex["BaseColor"].outputs[1], edge.inputs[0])
+            link(edge.outputs[0], shader.inputs["Alpha"])
         if name in ALPHA:
             shader.inputs["Alpha"].default_value = ALPHA[name]
             mat.surface_render_method = "BLENDED"
