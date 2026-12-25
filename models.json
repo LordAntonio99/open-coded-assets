@@ -230,7 +230,7 @@
     "kind": "Chromed ward wheelchair",
     "text": "Chromed tube frame with green vinyl, spoked wheels and drop-down footrests, one of them folded up. Blood soaked into the seat and back, finger smears and rust in the joints. Static mesh, wheels fixed in place; no bones and no brands.",
     "bones": 0,
-    "triangles": 54612, "size_mm": [1117, 685, 950], "materials": 2, "aim_m": 0.448, "texture": 4096, "web_mb": 13.3, "zip_mb": 90
+    "triangles": 54612, "size_mm": [1117, 685, 950], "materials": 2, "aim_m": 0.448, "texture": 4096, "web_mb": 13.2, "zip_mb": 90
   },
   {
     "slug": "wheelchair-antique",
@@ -284,7 +284,7 @@
     "kind": "Wooden crutch, snapped in two",
     "text": "The wooden crutch broken across both staves, with long pale splinters and blood on the break. Two halves in one static mesh, laid flat on the floor; no bones and no brands.",
     "bones": 0,
-    "triangles": 22180, "size_mm": [1536, 78, 570], "materials": 1, "aim_m": -0.094, "texture": 4096, "web_mb": 9.1, "zip_mb": 54
+    "triangles": 22180, "size_mm": [1536, 78, 570], "materials": 1, "aim_m": -0.094, "texture": 4096, "web_mb": 9.0, "zip_mb": 54
   },
   {
     "slug": "dead-aspidistra",
@@ -348,5 +348,89 @@
     "text": "Dry laurel with dead roses and chrysanthemums on a rusted easel. Purple ribbon with worn gold letters in Spanish: “No te olvidamos”, we will not forget you. Static mesh; no bones and no brands.",
     "bones": 0,
     "triangles": 41250, "size_mm": [860, 727, 1194], "materials": 2, "aim_m": 0.542, "texture": 4096, "web_mb": 17.0, "zip_mb": 100
+  },
+  {
+    "slug": "hydrotherapy-bath",
+    "name": "Hydrotherapy Bath",
+    "group": "furniture",
+    "kind": "Canvas-covered restraint bath",
+    "text": "Chipped enamel tub on iron feet with a canvas cover buckled over it, a hole for the head and a bloody tear in the middle. Two of its eleven straps are ripped off. Stagnant water inside; mixer column with taps and a dial thermometer. Static mesh. No bones and no brands.",
+    "bones": 0,
+    "triangles": 73604, "size_mm": [2054, 864, 1098], "materials": 2, "aim_m": 0.546, "texture": 4096, "web_mb": 12.9, "zip_mb": 87
+  },
+  {
+    "slug": "electroshock-machine",
+    "name": "Electroshock Machine",
+    "group": "furniture",
+    "kind": "Portable ECT set in a wooden case",
+    "text": "Open case with two dials, knobs and switches on a black panel, a bite block, a record sheet and the electrode headband lying in front on its cable. Spanish labels. Static mesh. No bones and no brands.",
+    "bones": 0,
+    "tilt": 60,
+    "triangles": 29076, "size_mm": [495, 774, 462], "materials": 1, "aim_m": 0.034, "texture": 4096, "web_mb": 6.9, "zip_mb": 47
+  },
+  {
+    "slug": "straitjacket-hanging",
+    "name": "Straitjacket, Hanging",
+    "group": "furniture",
+    "kind": "Canvas restraint jacket on a wall hook",
+    "text": "Stained canvas on a hanger and hook, with leather straps, steel buckles, dried blood and a hand print. One back strap hangs loose. The back sits flat against the wall; the lining is modelled. Static mesh, not a garment for a character. No bones and no brands.",
+    "bones": 0,
+    "triangles": 54820, "size_mm": [717, 149, 1463], "materials": 2, "aim_m": 1.635, "texture": 4096, "web_mb": 13.3, "zip_mb": 87
+  },
+  {
+    "slug": "straitjacket-dropped",
+    "name": "Straitjacket, Dropped",
+    "group": "furniture",
+    "kind": "Canvas restraint jacket on the floor",
+    "text": "The same jacket fallen in a heap, unbuckled, one sleeve stretched out and blood smeared across it. Shown upright here; the FBX lies flat, settled on the floor. Static mesh. No bones and no brands.",
+    "bones": 0,
+    "triangles": 54736, "size_mm": [995, 127, 1219], "materials": 2, "aim_m": 0.197, "texture": 4096, "web_mb": 12.6, "zip_mb": 82
+  },
+  {
+    "slug": "restraint-bed",
+    "name": "Restraint Bed",
+    "group": "furniture",
+    "kind": "Iron ward bed with leather straps",
+    "text": "Green iron frame bolted to the floor, striped mattress, two tight straps, one hanging loose, and wrist and ankle cuffs. Dried blood and hand prints. Static mesh. No bones and no brands.",
+    "bones": 0,
+    "triangles": 68612, "size_mm": [2172, 1386, 1039], "materials": 2, "aim_m": 0.379, "texture": 4096, "web_mb": 14.4, "zip_mb": 100
+  },
+  {
+    "slug": "gutted-mattress",
+    "name": "Gutted Mattress",
+    "group": "furniture",
+    "kind": "Slashed ward mattress",
+    "text": "Striped ticking cut open twice, with the stuffing pulled out and tufts lying around it. Sweat rings and old blood. Static mesh. No bones and no brands.",
+    "bones": 0,
+    "tilt": 50,
+    "triangles": 107734, "size_mm": [1991, 1279, 185], "materials": 1, "aim_m": 0.111, "texture": 4096, "web_mb": 12.9, "zip_mb": 69
+  },
+  {
+    "slug": "cell-peephole",
+    "name": "Cell Peephole",
+    "group": "furniture",
+    "kind": "Sliding observation hatch",
+    "text": "Riveted steel plate with a sliding cover half open over a barred slot, and a bloody hand print. Its sign reads “Celda 7”. Made to fix on a door or wall. Static mesh, the cover does not slide. No bones and no brands.",
+    "bones": 0,
+    "triangles": 6132, "size_mm": [390, 63, 318], "materials": 1, "aim_m": -0.0, "texture": 4096, "web_mb": 2.8, "zip_mb": 17
+  },
+  {
+    "slug": "cell-food-hatch",
+    "name": "Cell Food Hatch",
+    "group": "furniture",
+    "kind": "Drop-down meal hatch with its tray",
+    "text": "Steel hatch hanging open on two chains, with a metal tray, a tipped mug, a spoon and a bowl of dried food under a bloody smear. Spanish sign. Static mesh. No bones and no brands.",
+    "bones": 0,
+    "tilt": 62,
+    "triangles": 14022, "size_mm": [434, 261, 320], "materials": 1, "aim_m": -0.093, "texture": 4096, "web_mb": 4.4, "zip_mb": 28
+  },
+  {
+    "slug": "rotating-chair",
+    "name": "Rotating Chair",
+    "group": "furniture",
+    "kind": "Asylum spinning chair, 19th century style",
+    "text": "Slatted wooden chair on an iron pivot, turned by a hand crank, belt and pulley. Winged headrest, arm and leg cuffs, broken slats and old stains. Static mesh, nothing turns. No bones and no brands.",
+    "bones": 0,
+    "triangles": 64012, "size_mm": [1699, 1080, 1594], "materials": 1, "aim_m": 0.546, "texture": 4096, "web_mb": 10.2, "zip_mb": 66
   }
 ]

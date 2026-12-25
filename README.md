@@ -10,7 +10,7 @@ see-through (about 60% and 25% opacity). On the hospital beds, `Estructura` is t
 two-sided) and `Suero` the drip, whose BaseColor carries opacity in its alpha. `Cama_Trama_NormalDX` is a weave to tile
 over the linen, about every 32 mm. On the iron lung, `Vidrio` is the glass, with opacity in its BaseColor alpha, and
 `Sabana` the linen (two-sided, same weave). On the antique wheelchair, `Rejilla` is
-the cane, cut out by its BaseColor alpha (masked, two-sided). On the plants, `Hojas` is the leaves and petals, cut out the same way;
+the cane, cut out by its BaseColor alpha (masked, two-sided). On the straitjackets, `Lona` is the canvas (two-sided). On the plants, `Hojas` is the leaves and petals, cut out the same way;
 all seven plants share that leaf atlas. On the pocket watch, `Vidrio` is the crystal, also with opacity in its alpha.
 In the medkit, turn the `Tapa` bone about the hinge to open the lid (up to 180°) and slide `Cursor1` and `Cursor2` back along
 the zip; `SM_Botiquin` is the closed pouch alone, for dropping in a level. The `UCX_` boxes in the furniture and container FBX are collision for Unreal.
