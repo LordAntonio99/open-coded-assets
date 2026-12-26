@@ -459,7 +459,7 @@
     "text": "Rounded walnut case with torn speaker cloth, cream push buttons and a bloody hand print. The back is ripped off and the valves show. The dial lists cities in Spanish. Static mesh. No bones and no brands.",
     "bones": 0,
     "tilt": 70,
-    "triangles": 21428, "size_mm": [554, 291, 355], "materials": 1, "aim_m": 0.183, "texture": 4096, "web_mb": 6.5, "zip_mb": 44
+    "triangles": 21500, "size_mm": [554, 291, 355], "materials": 1, "aim_m": 0.183, "texture": 4096, "web_mb": 6.9, "zip_mb": 46
   },
   {
     "slug": "leatherette-sofa",
@@ -469,7 +469,7 @@
     "text": "Oxblood leatherette with buttons, piping and brass nails. Slashed cushions with the stuffing out, cigarette burns, sweat shine and dried blood. Static mesh. No bones and no brands.",
     "bones": 0,
     "tilt": 70,
-    "triangles": 128158, "size_mm": [2084, 893, 886], "materials": 1, "aim_m": 0.429, "texture": 4096, "web_mb": 11.2, "zip_mb": 64
+    "triangles": 128914, "size_mm": [2084, 893, 886], "materials": 1, "aim_m": 0.429, "texture": 4096, "web_mb": 11.2, "zip_mb": 63
   },
   {
     "slug": "leatherette-armchair",
@@ -479,7 +479,7 @@
     "text": "The armchair of the same set, slashed across the back and seat with the stuffing showing. Static mesh. No bones and no brands.",
     "bones": 0,
     "tilt": 70,
-    "triangles": 69118, "size_mm": [944, 845, 878], "materials": 1, "aim_m": 0.436, "texture": 4096, "web_mb": 8.3, "zip_mb": 60
+    "triangles": 69378, "size_mm": [944, 845, 878], "materials": 1, "aim_m": 0.436, "texture": 4096, "web_mb": 8.1, "zip_mb": 58
   },
   {
     "slug": "grandfather-clock",
@@ -498,7 +498,7 @@
     "text": "Black enamel chipped to rust, jammed type bars, missing keys and a night report in Spanish still in the roller. Static mesh. No bones and no brands.",
     "bones": 0,
     "tilt": 60,
-    "triangles": 27240, "size_mm": [447, 392, 372], "materials": 1, "aim_m": 0.09, "texture": 4096, "web_mb": 6.1, "zip_mb": 36
+    "triangles": 27240, "size_mm": [447, 392, 372], "materials": 1, "aim_m": 0.09, "texture": 4096, "web_mb": 6.2, "zip_mb": 37
   },
   {
     "slug": "telephone-switchboard",
@@ -545,7 +545,7 @@
     "text": "Open on the floor with folded pyjamas, tied letters, glasses and portraits with the faces scratched out. Stained striped lining with a bloody hand print. Static mesh. No bones and no brands.",
     "bones": 0,
     "tilt": 58,
-    "triangles": 54742, "size_mm": [592, 622, 474], "materials": 1, "aim_m": 0.059, "texture": 4096, "web_mb": 5.7, "zip_mb": 46
+    "triangles": 54742, "size_mm": [592, 626, 474], "materials": 1, "aim_m": 0.06, "texture": 4096, "web_mb": 5.7, "zip_mb": 47
   },
   {
     "slug": "suitcase-pile",
