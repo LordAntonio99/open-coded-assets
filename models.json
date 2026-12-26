@@ -555,5 +555,92 @@
     "text": "Five worn cases stacked askew and another leaning on them, in leather, vulcanised fibre and cardboard, with tags and stains. One static mesh. No bones and no brands.",
     "bones": 0,
     "triangles": 97150, "size_mm": [934, 536, 831], "materials": 1, "aim_m": 0.552, "texture": 4096, "web_mb": 9.2, "zip_mb": 61
+  },
+  {
+    "slug": "church-pew",
+    "name": "Church Pew",
+    "group": "furniture",
+    "kind": "Wooden pew with kneeler and book rack",
+    "text": "Dark oak with carved ends, a splintered back board, a bloody hand print and an open missal with a Spanish scrawl: “he does not hear us”. Kneeler and missal rack behind. Static mesh. No bones and no brands.",
+    "bones": 0,
+    "tilt": 70,
+    "triangles": 17132, "size_mm": [2106, 761, 934], "materials": 1, "aim_m": 0.218, "texture": 4096, "web_mb": 6.4, "zip_mb": 49
+  },
+  {
+    "slug": "wall-crucifix",
+    "name": "Wall Crucifix",
+    "group": "furniture",
+    "kind": "Large carved crucifix for a wall",
+    "text": "Painted wood carving with the paint flaked to the timber, a crown of thorns and brass caps on the cross. Flat back, ready to hang. Static mesh; the body starts from a CC0 MakeHuman mesh. No bones and no brands.",
+    "bones": 0,
+    "triangles": 99788, "size_mm": [1168, 222, 1946], "materials": 1, "aim_m": 1.381, "texture": 4096, "web_mb": 6.8, "zip_mb": 39
+  },
+  {
+    "slug": "altar-cross",
+    "name": "Altar Cross",
+    "group": "furniture",
+    "kind": "Tarnished brass cross on a stepped base",
+    "text": "Table crucifix in stained brass with rays behind the figure and an eight-sided stepped base. Static mesh; the body starts from a CC0 MakeHuman mesh. No bones and no brands.",
+    "bones": 0,
+    "triangles": 35892, "size_mm": [311, 181, 575], "materials": 1, "aim_m": 0.417, "texture": 4096, "web_mb": 3.7, "zip_mb": 19
+  },
+  {
+    "slug": "saint-lucy-statue",
+    "name": "Saint Lucy Statue",
+    "group": "furniture",
+    "kind": "Plaster saint with her eyes on a plate",
+    "text": "Chipped painted plaster, empty eye sockets weeping blood, a wire halo and the eyes on the plate she holds. One hand is broken off. Spanish name on the base. Static mesh; the body starts from a CC0 MakeHuman mesh. No bones and no brands.",
+    "bones": 0,
+    "tilt": 65,
+    "triangles": 107328, "size_mm": [526, 586, 1546], "materials": 1, "aim_m": 0.966, "texture": 4096, "web_mb": 7.4, "zip_mb": 45
+  },
+  {
+    "slug": "votive-candle-stand",
+    "name": "Votive Candle Stand",
+    "group": "furniture",
+    "kind": "Iron stand with three rows of candles",
+    "text": "Burnt-down candles on brass dishes, wax hanging from the rails, a sand tray and a coin box forced open. Spanish enamel plate. Unlit, static mesh. No bones and no brands.",
+    "bones": 0,
+    "tilt": 70,
+    "triangles": 74370, "size_mm": [992, 592, 1360], "materials": 1, "aim_m": 0.952, "texture": 4096, "web_mb": 9.1, "zip_mb": 54
+  },
+  {
+    "slug": "confessional",
+    "name": "Confessional",
+    "group": "furniture",
+    "kind": "Wooden confessional booth",
+    "text": "Dark oak booth with a torn curtain, a stole over the half-open door and a lattice punched through on one side. Spanish card above the door. Static mesh, the door stays ajar. No bones and no brands.",
+    "bones": 0,
+    "triangles": 57026, "size_mm": [1800, 1290, 2506], "materials": 2, "aim_m": 2.187, "texture": 4096, "web_mb": 14.5, "zip_mb": 112
+  },
+  {
+    "slug": "closed-coffin",
+    "name": "Closed Coffin",
+    "group": "furniture",
+    "kind": "Six-sided coffin with its lid on",
+    "text": "Dark wood with iron handles, brass wing screws, a small crucifix, a numbered plate in Spanish and a bloodstained strip of satin caught under the lid. Static mesh, it does not open. No bones and no brands.",
+    "bones": 0,
+    "tilt": 60,
+    "triangles": 33180, "size_mm": [1990, 727, 538], "materials": 1, "aim_m": 0.383, "texture": 4096, "web_mb": 7.7, "zip_mb": 53
+  },
+  {
+    "slug": "open-coffin",
+    "name": "Open Coffin",
+    "group": "furniture",
+    "kind": "The same coffin, open and empty",
+    "text": "Pleated satin stained by the body that lay there, a rosary left behind, and the lid scratched from the inside. Static mesh, the lid does not move. No bones and no brands.",
+    "bones": 0,
+    "tilt": 60,
+    "triangles": 112202, "size_mm": [2028, 961, 1057], "materials": 1, "aim_m": 0.238, "texture": 4096, "web_mb": 10.1, "zip_mb": 61
+  },
+  {
+    "slug": "prayer-kneeler",
+    "name": "Prayer Kneeler",
+    "group": "furniture",
+    "kind": "Prie-dieu in worn red velvet",
+    "text": "Oak kneeler with buttoned velvet, brass nails, a bone rosary hanging from the rest and dark stains where the knees go. Static mesh. No bones and no brands.",
+    "bones": 0,
+    "tilt": 65,
+    "triangles": 22184, "size_mm": [601, 550, 912], "materials": 1, "aim_m": 0.845, "texture": 4096, "web_mb": 6.2, "zip_mb": 42
   }
 ]

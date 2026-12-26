@@ -19,7 +19,8 @@ Maps are BaseColor (sRGB), NormalDX (DirectX, flip green for Blender or Godot) a
 ## Licence
 
 Models and textures: [CC BY 4.0](LICENSE). Credit "Open Coded Assets". The katana textures start from CC0 photographs by
-[Poly Haven](https://polyhaven.com). `vendor/` keeps its own licences.
+[Poly Haven](https://polyhaven.com). The bodies of the
+crucifixes and the saint start from the CC0 base mesh of [MakeHuman](http://www.makehumancommunity.org). `vendor/` keeps its own licences.
 
 Real-world designs are reproduced as game props; no manufacturer made or endorses them. These are surface models, not
 printable or working parts. The models were built with Python scripts written with AI assistance.
