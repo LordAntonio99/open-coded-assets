@@ -732,5 +732,95 @@
     "bones": 0,
     "tilt": 74,
     "triangles": 30004, "size_mm": [583, 709, 1774], "materials": 1, "aim_m": 0.994, "texture": 4096, "web_mb": 6.0, "zip_mb": 39
+  },
+  {
+    "slug": "antique-incubator",
+    "name": "Antique Incubator",
+    "group": "furniture",
+    "kind": "Glass-hooded incubator with a smashed lid",
+    "text": "Hospital green cabinet with dials, porthole sleeves and bloody handprints on the glass. The temperature chart drops at 03:14. Empty inside. Spanish labels. Static mesh. No bones and no brands.",
+    "bones": 0,
+    "tilt": 72,
+    "triangles": 89058, "size_mm": [1157, 946, 1306], "materials": 2, "aim_m": 0.78, "texture": 4096, "web_mb": 10.0, "zip_mb": 60
+  },
+  {
+    "slug": "iron-cot",
+    "name": "Iron Cot",
+    "group": "furniture",
+    "kind": "Rusty hospital cot with a dropped side rail",
+    "text": "Bent bars, brass knobs, a stained mattress and blue blanket, a leather strap on the rail and a bent mobile of moons and stars. Empty. Static mesh. No bones and no brands.",
+    "bones": 0,
+    "tilt": 68,
+    "triangles": 125284, "size_mm": [1379, 858, 1423], "materials": 1, "aim_m": 0.52, "texture": 4096, "web_mb": 12.6, "zip_mb": 69
+  },
+  {
+    "slug": "baby-scale",
+    "name": "Baby Scale",
+    "group": "furniture",
+    "kind": "Enamel scale with a sliding weight",
+    "text": "Chipped white enamel tray and base, a brass beam that reads up to 10 kg and a stained cloth over the edge. Tabletop size, static mesh. No bones and no brands.",
+    "bones": 0,
+    "tilt": 70,
+    "triangles": 44856, "size_mm": [578, 367, 339], "materials": 1, "aim_m": 0.267, "texture": 4096, "web_mb": 5.1, "zip_mb": 37
+  },
+  {
+    "slug": "delivery-bed",
+    "name": "Delivery Bed",
+    "group": "furniture",
+    "kind": "Enamel delivery bed with leather leg rests",
+    "text": "Raised back, wrist straps, one snapped leg strap, a bloodstained sheet and an enamel bucket on the floor. Spanish enamel plate. Static mesh, the sections do not move. No bones and no brands.",
+    "bones": 0,
+    "tilt": 68,
+    "triangles": 111498, "size_mm": [999, 1494, 1338], "materials": 1, "aim_m": 0.871, "texture": 4096, "web_mb": 10.3, "zip_mb": 54
+  },
+  {
+    "slug": "rocking-horse",
+    "name": "Rocking Horse",
+    "group": "furniture",
+    "kind": "Dapple grey wooden horse on red rockers",
+    "text": "Cracked paint, leather saddle and bridle, a horsehair mane and one empty eye. Bloody finger marks on the neck and rump. Static mesh. No bones and no brands.",
+    "bones": 0,
+    "tilt": 76,
+    "triangles": 130494, "size_mm": [1360, 317, 1024], "materials": 1, "aim_m": 0.638, "texture": 4096, "web_mb": 10.5, "zip_mb": 46
+  },
+  {
+    "slug": "dolls-house",
+    "name": "Dolls' House",
+    "group": "furniture",
+    "kind": "Open dolls' house with four furnished rooms",
+    "text": "Missing roof tiles, tally marks on the wallpaper and a tiny family in the attic. One of them is somewhere else. Static mesh, the door does not move. No bones and no brands.",
+    "bones": 0,
+    "tilt": 72,
+    "triangles": 42416, "size_mm": [847, 674, 783], "materials": 1, "aim_m": 0.532, "texture": 4096, "web_mb": 8.0, "zip_mb": 46
+  },
+  {
+    "slug": "porcelain-doll",
+    "name": "Porcelain Doll",
+    "group": "furniture",
+    "kind": "Broken doll sitting on the floor",
+    "text": "Half the forehead is gone and shows the hollow head. Glass eye, cracked glaze, a stained cotton dress and one arm lying beside it. Static mesh; the head and hands start from a CC0 MakeHuman mesh. No bones and no brands.",
+    "bones": 0,
+    "tilt": 74,
+    "triangles": 156400, "size_mm": [479, 410, 339], "materials": 1, "aim_m": 0.042, "texture": 4096, "web_mb": 9.1, "zip_mb": 43
+  },
+  {
+    "slug": "vintage-pram",
+    "name": "Vintage Pram",
+    "group": "furniture",
+    "kind": "1950s coach-built pram with a torn hood",
+    "text": "Navy body with white lines, chrome springs, spoked wheels and a rumpled blanket inside. Static mesh, the wheels do not turn. No bones and no brands.",
+    "bones": 0,
+    "tilt": 66,
+    "triangles": 107048, "size_mm": [1291, 572, 1098], "materials": 1, "aim_m": 0.593, "texture": 4096, "web_mb": 10.6, "zip_mb": 62
+  },
+  {
+    "slug": "school-desk",
+    "name": "School Desk",
+    "group": "furniture",
+    "kind": "Child's desk with a bench and a carved lid",
+    "text": "Slanted wooden lid with an inkwell, a page of written punishment, a child's drawing and carved words. Spanish texts. Static mesh, the lid does not move. No bones and no brands.",
+    "bones": 0,
+    "tilt": 62,
+    "triangles": 10102, "size_mm": [628, 819, 712], "materials": 1, "aim_m": 0.693, "texture": 4096, "web_mb": 5.6, "zip_mb": 39
   }
 ]
