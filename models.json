@@ -822,5 +822,115 @@
     "bones": 0,
     "tilt": 62,
     "triangles": 10102, "size_mm": [628, 819, 712], "materials": 1, "aim_m": 0.693, "texture": 4096, "web_mb": 5.6, "zip_mb": 39
+  },
+  {
+    "slug": "sandbag-wall",
+    "name": "Sandbag Wall",
+    "group": "furniture",
+    "kind": "Collapsed barricade with a quarantine sign",
+    "text": "Stacked, stained burlap bags, one end fallen and leaking sand, spent cases on the ground and a dented sign that warns of shooting on sight. Bloody handprints. Spanish texts. Static mesh. No bones and no brands.",
+    "bones": 0,
+    "tilt": 70,
+    "triangles": 156154, "size_mm": [2866, 1528, 890], "materials": 1, "aim_m": 0.402, "texture": 4096, "web_mb": 8.1, "zip_mb": 59
+  },
+  {
+    "slug": "triage-tent",
+    "name": "Triage Tent",
+    "group": "furniture",
+    "kind": "Military canvas tent with a tied-back flap",
+    "text": "Steel frame, guy ropes, sandbags and a tally board that sorts people by colour. The black row is the longest. You can walk in; it is empty inside. Spanish texts. Static mesh. No bones and no brands.",
+    "bones": 0,
+    "tilt": 74,
+    "triangles": 181882, "size_mm": [3922, 3896, 2305], "materials": 1, "aim_m": 2.24, "texture": 4096, "web_mb": 8.2, "zip_mb": 51
+  },
+  {
+    "slug": "decontamination-shower",
+    "name": "Decontamination Shower",
+    "group": "furniture",
+    "kind": "Plastic cubicle on a yellow tray",
+    "text": "Clear curtains on a pipe frame with bloody handprints, a wooden pallet, a rusty spray arm, a sprayer bottle and a sheet of instructions. Spanish texts. Static mesh, the curtains do not move. No bones and no brands.",
+    "bones": 0,
+    "tilt": 74,
+    "triangles": 107500, "size_mm": [2125, 1854, 2176], "materials": 2, "aim_m": 1.042, "texture": 4096, "web_mb": 8.4, "zip_mb": 62
+  },
+  {
+    "slug": "biohazard-drums",
+    "name": "Biohazard Drums",
+    "group": "furniture",
+    "kind": "Three dented yellow drums of medical waste",
+    "text": "One sealed, one overflowing with red bags and one on its side, with loose lids and a lost glove. Spanish labels. Static mesh; the glove starts from a CC0 MakeHuman mesh. No bones and no brands.",
+    "bones": 0,
+    "tilt": 64,
+    "triangles": 57982, "size_mm": [1946, 1906, 1215], "materials": 1, "aim_m": 0.704, "texture": 4096, "web_mb": 5.5, "zip_mb": 45
+  },
+  {
+    "slug": "plastic-zip-door",
+    "name": "Plastic Zip Door",
+    "group": "furniture",
+    "kind": "Taped isolation frame with a half-open zipper",
+    "text": "Clear sheeting on a wooden frame that fits a doorway, with a hanging sign where the count of people inside has been crossed out. Bloody handprints. Spanish texts. Static mesh, the zipper does not move. No bones and no brands.",
+    "bones": 0,
+    "tilt": 82,
+    "triangles": 103146, "size_mm": [1366, 458, 2203], "materials": 2, "aim_m": 1.5, "texture": 4096, "web_mb": 8.1, "zip_mb": 51
+  },
+  {
+    "slug": "hazmat-suit",
+    "name": "Hazmat Suit",
+    "group": "furniture",
+    "kind": "Yellow suit hanging from a wall hook",
+    "text": "Slashed at the chest, muddy to the knees, with taped rubber gloves and a pair of boots on the floor. Empty. Static mesh; the gloves start from a CC0 MakeHuman mesh. No bones and no brands.",
+    "bones": 0,
+    "tilt": 82,
+    "triangles": 126056, "size_mm": [766, 455, 2165], "materials": 1, "aim_m": 1.051, "texture": 4096, "web_mb": 6.8, "zip_mb": 46
+  },
+  {
+    "slug": "gas-mask",
+    "name": "Gas Mask",
+    "group": "furniture",
+    "kind": "Black rubber mask with an expired filter",
+    "text": "One lens cracked and bloody inside, the other fogged, five loose straps with steel buckles and an olive filter can. Spanish label. Static mesh, no real model. No bones and no brands.",
+    "bones": 0,
+    "tilt": 48,
+    "triangles": 34570, "size_mm": [708, 499, 144], "materials": 1, "aim_m": 0.095, "texture": 4096, "web_mb": 2.2, "zip_mb": 36
+  },
+  {
+    "slug": "razor-wire",
+    "name": "Razor Wire",
+    "group": "furniture",
+    "kind": "Double coil of rusty concertina wire",
+    "text": "Three pigtail stakes, two strands of barbed wire and torn pieces of hospital cloth caught on the blades. 2.9 m long, repeat it to make a fence. Static mesh. No bones and no brands.",
+    "bones": 0,
+    "tilt": 74,
+    "triangles": 90312, "size_mm": [2855, 919, 1078], "materials": 1, "aim_m": 0.448, "texture": 4096, "web_mb": 11.1, "zip_mb": 66
+  },
+  {
+    "slug": "cheval-de-frise",
+    "name": "Cheval de Frise",
+    "group": "furniture",
+    "kind": "Sharpened stakes lashed to a log",
+    "text": "Sixteen stakes tied with wire, one snapped, barbed wire between the points, bloody rags and a red stop plate. Spanish texts. Static mesh. No bones and no brands.",
+    "bones": 0,
+    "tilt": 72,
+    "triangles": 89102, "size_mm": [2321, 1488, 1203], "materials": 1, "aim_m": 0.95, "texture": 4096, "web_mb": 8.1, "zip_mb": 61
+  },
+  {
+    "slug": "windsock",
+    "name": "Windsock",
+    "group": "furniture",
+    "kind": "Torn orange and white windsock on a mast",
+    "text": "3 m galvanised mast with a rusty cage. There is no wind: the sock hangs dead and frayed. Bloody handprint on the junction box. Static mesh, the cloth does not move. No bones and no brands.",
+    "bones": 0,
+    "tilt": 80,
+    "triangles": 34036, "size_mm": [737, 492, 2986], "materials": 1, "aim_m": 2.563, "texture": 4096, "web_mb": 3.7, "zip_mb": 39
+  },
+  {
+    "slug": "helipad-light",
+    "name": "Helipad Light",
+    "group": "furniture",
+    "kind": "Green perimeter light with broken glass",
+    "text": "Yellow cast base bolted to a concrete slab, bent wire guard, a dead bulb and shards on the ground. It has no light of its own. Static mesh. No bones and no brands.",
+    "bones": 0,
+    "tilt": 60,
+    "triangles": 17160, "size_mm": [429, 763, 334], "materials": 1, "aim_m": 0.195, "texture": 4096, "web_mb": 1.7, "zip_mb": 22
   }
 ]

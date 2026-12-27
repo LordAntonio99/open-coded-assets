@@ -11,7 +11,7 @@ two-sided) and `Suero` the drip, whose BaseColor carries opacity in its alpha. `
 over the linen, about every 32 mm. On the iron lung, `Vidrio` is the glass, with opacity in its BaseColor alpha, and
 `Sabana` the linen (two-sided, same weave). On the antique wheelchair, `Rejilla` is
 the cane, cut out by its BaseColor alpha (masked, two-sided). On the straitjackets, `Lona` is the canvas (two-sided). On the plants, `Hojas` is the leaves and petals, cut out the same way;
-all seven plants share that leaf atlas. On the pocket watch, `Vidrio` is the crystal, also with opacity in its alpha. The antique incubator has the same kind of `Vidrio`.
+all seven plants share that leaf atlas. On the pocket watch, `Vidrio` is the crystal, also with opacity in its alpha. The antique incubator has the same kind of `Vidrio`, and so do the plastic sheets of the decontamination shower and the zip door.
 In the medkit, turn the `Tapa` bone about the hinge to open the lid (up to 180°) and slide `Cursor1` and `Cursor2` back along
 the zip; `SM_Botiquin` is the closed pouch alone, for dropping in a level. The `UCX_` boxes in the furniture and container FBX are collision for Unreal.
 Maps are BaseColor (sRGB), NormalDX (DirectX, flip green for Blender or Godot) and ORM (occlusion, roughness, metallic; linear).
@@ -20,7 +20,7 @@ Maps are BaseColor (sRGB), NormalDX (DirectX, flip green for Blender or Godot) a
 
 Models and textures: [CC BY 4.0](LICENSE). Credit "Open Coded Assets". The katana textures start from CC0 photographs by
 [Poly Haven](https://polyhaven.com). The bodies of the
-crucifixes and the saint, the head and hand in the specimen cabinet, and the head and hands of the porcelain doll, start from the CC0 base mesh of [MakeHuman](http://www.makehumancommunity.org). `vendor/` keeps its own licences.
+crucifixes and the saint, the head and hand in the specimen cabinet, the head and hands of the porcelain doll, and the gloves of the hazmat suit and the biohazard drums, start from the CC0 base mesh of [MakeHuman](http://www.makehumancommunity.org). `vendor/` keeps its own licences.
 
 Real-world designs are reproduced as game props; no manufacturer made or endorses them. These are surface models, not
 printable or working parts. The models were built with Python scripts written with AI assistance.
