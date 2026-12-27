@@ -642,5 +642,95 @@
     "bones": 0,
     "tilt": 65,
     "triangles": 22184, "size_mm": [601, 550, 912], "materials": 1, "aim_m": 0.845, "texture": 4096, "web_mb": 6.2, "zip_mb": 42
+  },
+  {
+    "slug": "operating-lamp",
+    "name": "Operating Lamp",
+    "group": "furniture",
+    "kind": "Ceiling surgical lamp with a broken mirror ring",
+    "text": "White enamel dome with a ring of mirrors, several smashed, on a counterweighted arm. Bloody drag marks inside. Hangs from the ceiling: its rosette is at 1.30 m. Unlit, static mesh. No bones and no brands.",
+    "bones": 0,
+    "tilt": 108,
+    "triangles": 26610, "size_mm": [1414, 826, 1299], "materials": 1, "aim_m": 0.394, "texture": 4096, "web_mb": 6.4, "zip_mb": 40
+  },
+  {
+    "slug": "operating-table",
+    "name": "Operating Table",
+    "group": "furniture",
+    "kind": "Articulated table with arm boards and straps",
+    "text": "Cracked black leather, slashed open at the chest, on an enamel pillar with a crank wheel and foot pedals. Leather straps on the waist and wrists. Static mesh, the sections do not move. No bones and no brands.",
+    "bones": 0,
+    "tilt": 62,
+    "triangles": 88946, "size_mm": [1709, 1866, 1354], "materials": 1, "aim_m": 0.817, "texture": 4096, "web_mb": 10.8, "zip_mb": 58
+  },
+  {
+    "slug": "bellows-ventilator",
+    "name": "Bellows Ventilator",
+    "group": "furniture",
+    "kind": "Old breathing machine with a rubber bellows",
+    "text": "Hospital green cabinet with three dials, an oxygen bottle, corrugated hoses and a hanging mask. The bellows sags to one side and a panel hangs open. Spanish labels. Static mesh. No bones and no brands.",
+    "bones": 0,
+    "tilt": 72,
+    "triangles": 61950, "size_mm": [921, 1020, 1592], "materials": 1, "aim_m": 0.856, "texture": 4096, "web_mb": 8.0, "zip_mb": 54
+  },
+  {
+    "slug": "defibrillator-cart",
+    "name": "Defibrillator Cart",
+    "group": "furniture",
+    "kind": "Early defibrillator on a trolley",
+    "text": "Smashed oscilloscope, one paddle on top and the other hanging from its coiled cable, and a bloodstained strip of paper still coming out. Spanish labels. Static mesh. No bones and no brands.",
+    "bones": 0,
+    "tilt": 70,
+    "triangles": 40340, "size_mm": [664, 833, 1228], "materials": 1, "aim_m": 1.135, "texture": 4096, "web_mb": 6.8, "zip_mb": 43
+  },
+  {
+    "slug": "instrument-table",
+    "name": "Instrument Table",
+    "group": "furniture",
+    "kind": "Surgical tray stand under a bloody green drape",
+    "text": "Bone saw, clamps, scissors, retractors, gauze and two kidney dishes laid out on a stained cloth. Steel stand on castors. The instruments are part of one static mesh. No bones and no brands.",
+    "bones": 0,
+    "tilt": 55,
+    "triangles": 120464, "size_mm": [699, 610, 923], "materials": 1, "aim_m": 0.878, "texture": 4096, "web_mb": 9.5, "zip_mb": 60
+  },
+  {
+    "slug": "scrub-sink",
+    "name": "Surgical Scrub Sink",
+    "group": "furniture",
+    "kind": "Two-place porcelain sink with foot pedals",
+    "text": "Wall-mounted sink full of bloody water, with elbow taps, a glass soap dispenser, two bars of soap and a towel over the edge. Spanish enamel plate. Flat back, static mesh. No bones and no brands.",
+    "bones": 0,
+    "tilt": 62,
+    "triangles": 46040, "size_mm": [1240, 518, 1345], "materials": 1, "aim_m": 1.161, "texture": 4096, "web_mb": 5.8, "zip_mb": 39
+  },
+  {
+    "slug": "specimen-cabinet",
+    "name": "Specimen Cabinet",
+    "group": "furniture",
+    "kind": "Wooden cabinet of organs in formalin",
+    "text": "Labelled jars on four shelves: a head, a hand, organs and stranger things. One jar and one door are broken. Handwritten Spanish labels. Static mesh; the head and hand start from a CC0 MakeHuman mesh. No bones and no brands.",
+    "bones": 0,
+    "tilt": 78,
+    "triangles": 136444, "size_mm": [1080, 896, 1906], "materials": 2, "aim_m": 1.122, "texture": 4096, "web_mb": 11.4, "zip_mb": 63
+  },
+  {
+    "slug": "burnt-bed",
+    "name": "Burnt Hospital Bed",
+    "group": "furniture",
+    "kind": "Iron bed after a fire",
+    "text": "Rust and scale on a warped frame, bare springs, a charred lump of mattress, a scrap of blanket and ash on the floor below. Static mesh. No bones and no brands.",
+    "bones": 0,
+    "tilt": 62,
+    "triangles": 201120, "size_mm": [1012, 2134, 1136], "materials": 1, "aim_m": 0.389, "texture": 4096, "web_mb": 17.1, "zip_mb": 81
+  },
+  {
+    "slug": "burnt-iv-stand",
+    "name": "Burnt IV Stand",
+    "group": "furniture",
+    "kind": "IV stand bent by the heat",
+    "text": "Scorched steel pole sagging to one side, a melted bag still on its hook and castors fused into puddles. Static mesh. No bones and no brands.",
+    "bones": 0,
+    "tilt": 74,
+    "triangles": 30004, "size_mm": [583, 709, 1774], "materials": 1, "aim_m": 0.994, "texture": 4096, "web_mb": 6.0, "zip_mb": 39
   }
 ]
