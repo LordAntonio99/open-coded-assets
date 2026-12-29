@@ -5,7 +5,7 @@
     "kind": "9 mm toggle-lock pistol",
     "text": "German army pistol of the late 1930s: worn bluing, hand-checkered walnut grips and an aluminium magazine base. Toggle, trigger, safety and magazine are separate rigged parts.",
     "bones": 15,
-    "triangles": 197805, "size_mm": [222, 36, 140], "materials": 7, "aim_m": -0.016, "texture": 8192, "web_mb": 18.9, "zip_mb": 91
+    "triangles": 197805, "size_mm": [222, 36, 140], "materials": 7, "aim_m": -0.016, "texture": 8192, "web_mb": 16.8, "zip_mb": 91
   },
   {
     "slug": "sks",
@@ -13,7 +13,7 @@
     "kind": "7.62 mm carbine",
     "text": "Semi-automatic carbine with walnut furniture and satin steel. Bolt, trigger and magazine are separate rigged parts.",
     "bones": 5,
-    "triangles": 80358, "size_mm": [1028, 81, 188], "materials": 6, "aim_m": -0.032, "texture": 4096, "web_mb": 7.1, "zip_mb": 52
+    "triangles": 80358, "size_mm": [1028, 81, 188], "materials": 6, "aim_m": -0.032, "texture": 4096, "web_mb": 6.0, "zip_mb": 52
   },
   {
     "slug": "katana",
@@ -21,7 +21,7 @@
     "kind": "Curved sword",
     "text": "Polished blade with a wavy temper line, modelled cord wrap over an ivory grain, and a copper collar. Static mesh with collision hulls; no scabbard.",
     "bones": 0,
-    "triangles": 74444, "size_mm": [1050, 78, 99], "materials": 1, "aim_m": 0.006, "texture": 4096, "web_mb": 12.2, "zip_mb": 84
+    "triangles": 74444, "size_mm": [1050, 78, 99], "materials": 1, "aim_m": 0.006, "texture": 4096, "web_mb": 9.9, "zip_mb": 84
   },
   {
     "slug": "mosin",
@@ -29,7 +29,7 @@
     "kind": "7.62 mm bolt-action rifle",
     "text": "Infantry rifle after a 1939 example: straight bolt, round receiver, stained and varnished birch stock. The bolt, trigger and cartridges are separate rigged parts.",
     "bones": 18,
-    "triangles": 98530, "size_mm": [1232, 98, 199], "materials": 7, "aim_m": 0.026, "texture": 8192, "web_mb": 9.9, "zip_mb": 281
+    "triangles": 98530, "size_mm": [1232, 98, 199], "materials": 7, "aim_m": 0.026, "texture": 8192, "web_mb": 8.8, "zip_mb": 281
   },
   {
     "slug": "pistol-50",
@@ -37,7 +37,7 @@
     "kind": ".50 AE gas-operated pistol",
     "text": "Large blued pistol with a ribbed barrel, slab-sided slide and pebbled grips. Slide, bolt, hammer, safety, trigger and magazine are separate rigged parts. No maker's marks.",
     "bones": 15,
-    "triangles": 222142, "size_mm": [273, 43, 159], "materials": 8, "aim_m": -0.039, "texture": 4096, "web_mb": 23.8, "zip_mb": 126
+    "triangles": 222142, "size_mm": [273, 43, 159], "materials": 8, "aim_m": -0.039, "texture": 4096, "web_mb": 20.8, "zip_mb": 126
   },
   {
     "slug": "revolver-357",
@@ -53,7 +53,7 @@
     "kind": "4.6 mm compact submachine gun",
     "text": "Black polymer gun with a full-length rail, flip-up sights, folding foregrip and sliding stock. Stock, foregrip, bolt, selector and magazine are separate rigged parts. No maker's marks.",
     "bones": 18,
-    "triangles": 215817, "size_mm": [415, 56, 186], "materials": 7, "aim_m": -0.019, "texture": 4096, "web_mb": 23.0, "zip_mb": 117
+    "triangles": 215817, "size_mm": [415, 56, 186], "materials": 7, "aim_m": -0.019, "texture": 4096, "web_mb": 19.9, "zip_mb": 117
   },
   {
     "slug": "pdw-57",
@@ -61,7 +61,7 @@
     "kind": "5.7 mm bullpup submachine gun",
     "text": "Bullpup with a thumbhole stock and a smoked see-through magazine lying along the top, loaded with cartridges. Magazine, trigger, selector and charging handle are separate rigged parts. No maker's marks.",
     "bones": 12,
-    "triangles": 259010, "size_mm": [505, 55, 199], "materials": 9, "aim_m": 0.022, "texture": 16384, "web_mb": 21.1, "zip_mb": 169
+    "triangles": 259010, "size_mm": [505, 55, 199], "materials": 9, "aim_m": 0.022, "texture": 16384, "web_mb": 19.4, "zip_mb": 169
   },
   {
     "slug": "m9-bayonet",
@@ -69,7 +69,7 @@
     "kind": "Bayonet and field knife",
     "text": "US service bayonet with a dark, worn blade: saw teeth on the spine, a fuller on one side and the oval wire-cutter hole. Green knurled handle, muzzle ring and pommel latch. Static mesh with one material; no scabbard and no maker's marks.",
     "bones": 0,
-    "triangles": 47350, "size_mm": [311, 33, 82], "materials": 1, "aim_m": 0.006, "texture": 4096, "web_mb": 8.1, "zip_mb": 35
+    "triangles": 47350, "size_mm": [311, 33, 82], "materials": 1, "aim_m": 0.006, "texture": 4096, "web_mb": 6.8, "zip_mb": 35
   },
   {
     "slug": "karambit",
@@ -85,7 +85,7 @@
     "kind": "Folding balisong knife",
     "text": "Original design with a sweeping scimitar blade: dark stonewashed flats, a satin grind and a hooked tang. Worn black handles with brushed steel inlays, bronze washers and a T-latch. Blade, both handles and latch are separate parts whose origins sit on their hinges, so it folds shut. No bones and no maker's marks.",
     "bones": 0,
-    "triangles": 93612, "size_mm": [273, 13, 85], "materials": 1, "aim_m": -0.001, "texture": 4096, "web_mb": 11.1, "zip_mb": 53
+    "triangles": 93612, "size_mm": [273, 13, 85], "materials": 1, "aim_m": -0.001, "texture": 4096, "web_mb": 9.5, "zip_mb": 53
   },
   {
     "slug": "hospital-bed-a",
@@ -94,7 +94,7 @@
     "kind": "Crank hospital bed, days after",
     "text": "Flat crank bed with the blue sheet dragged down to the foot. Dried blood, sweat rings and a hand print; saline bag half full on the drip pole. One barred side rail is up and the other folded down. Static mesh, rails fixed in place; no bones and no brands.",
     "bones": 0,
-    "triangles": 107569, "size_mm": [2253, 1274, 2002], "materials": 3, "aim_m": 0.594, "texture": 4096, "web_mb": 13.1, "zip_mb": 92
+    "triangles": 107569, "size_mm": [2253, 1274, 2002], "materials": 3, "aim_m": 0.594, "texture": 4096, "web_mb": 9.1, "zip_mb": 92
   },
   {
     "slug": "hospital-bed-b",
@@ -103,7 +103,7 @@
     "kind": "Crank hospital bed, just used",
     "text": "Backrest raised, blue linen soaked and spattered, the sheet sliding off the folded rail. A nearly empty blood bag hangs from the pole and its line trails on the floor. Static mesh, rails fixed in place; no bones and no brands.",
     "bones": 0,
-    "triangles": 108130, "size_mm": [2253, 1271, 2004], "materials": 3, "aim_m": 0.55, "texture": 4096, "web_mb": 13.7, "zip_mb": 94
+    "triangles": 108130, "size_mm": [2253, 1271, 2004], "materials": 3, "aim_m": 0.55, "texture": 4096, "web_mb": 9.6, "zip_mb": 94
   },
   {
     "slug": "hospital-bed-c",
@@ -112,7 +112,7 @@
     "kind": "Crank hospital bed, years on",
     "text": "Bare striped mattress knocked askew under a crumpled blue sheet, with damp, mould, rust and old blood. One side rail sags with a bar missing; the drip pole is bent and its bag has dried out. Static mesh, rails fixed in place; no bones and no brands.",
     "bones": 0,
-    "triangles": 90574, "size_mm": [2277, 1389, 2013], "materials": 3, "aim_m": 0.647, "texture": 4096, "web_mb": 13.3, "zip_mb": 85
+    "triangles": 90574, "size_mm": [2277, 1389, 2013], "materials": 3, "aim_m": 0.647, "texture": 4096, "web_mb": 9.4, "zip_mb": 85
   },
   {
     "slug": "iron-lung",
@@ -121,7 +121,7 @@
     "kind": "Tank respirator, 1950s style",
     "text": "Enamelled tank left open with its cot pulled out and a bloody sheet snagged on the rim. Bloody hands on the inside of the windows, one of them cracked. Port covers, pressure gauge, leather bellows, motor and control box. Static mesh, nothing opens; no bones and no brands.",
     "bones": 0,
-    "triangles": 134378, "size_mm": [3087, 1302, 1699], "materials": 4, "aim_m": 0.901, "texture": 4096, "web_mb": 22.6, "zip_mb": 140
+    "triangles": 134378, "size_mm": [3087, 1302, 1699], "materials": 4, "aim_m": 0.901, "texture": 4096, "web_mb": 16.2, "zip_mb": 140
   },
   {
     "slug": "restraint-chair",
@@ -130,7 +130,7 @@
     "kind": "Asylum chair, bolted down",
     "text": "Oak frame with buttoned leather, a head ring and straps for wrists, waist, chest and ankles. Soaked seat, blood under the wrist cuffs and nail scratches along the arms. Static mesh, straps fixed in place; no bones and no brands.",
     "bones": 0,
-    "triangles": 83720, "size_mm": [1120, 701, 1373], "materials": 1, "aim_m": 0.503, "texture": 4096, "web_mb": 12.0, "zip_mb": 73
+    "triangles": 83720, "size_mm": [1120, 701, 1373], "materials": 1, "aim_m": 0.503, "texture": 4096, "web_mb": 8.8, "zip_mb": 73
   },
   {
     "slug": "autopsy-table",
@@ -139,7 +139,7 @@
     "kind": "Pedestal table, just used",
     "text": "Stainless steel pedestal table with four perforated grilles, one lifted out of place. Blood runs to the drain and the sink is full of stained water. Lever tap, hand spray, cutting board and head block. Static mesh; no bones and no brands.",
     "bones": 0,
-    "triangles": 48870, "size_mm": [2337, 822, 1318], "materials": 2, "aim_m": 0.927, "texture": 4096, "web_mb": 9.1, "zip_mb": 74
+    "triangles": 48870, "size_mm": [2337, 822, 1318], "materials": 2, "aim_m": 0.927, "texture": 4096, "web_mb": 5.7, "zip_mb": 74
   },
   {
     "slug": "medkit",
@@ -149,7 +149,7 @@
     "text": "Worn red cordura pouch with a two-way zip, shown open. The lid, both zip pulls and every item sit on their own bones, ready for a healing animation: two bandages, pressure dressing, gauze, pill blister, shears with a moving blade, tape, antiseptic bottle and tourniquet. The FBX rests closed (242 × 167 × 97 mm); the loose items also come as separate files. Spanish labels, no brands.",
     "bones": 14,
     "tilt": 55,
-    "triangles": 95808, "size_mm": [249, 231, 193], "materials": 2, "aim_m": 0.04, "texture": 4096, "web_mb": 20.4, "zip_mb": 134
+    "triangles": 95808, "size_mm": [249, 231, 193], "materials": 2, "aim_m": 0.04, "texture": 4096, "web_mb": 17.0, "zip_mb": 134
   },
   {
     "slug": "bandage",
@@ -203,7 +203,7 @@
     "kind": "Wooden army crate",
     "text": "Green painted planks with worn stencils in Spanish, steel straps and latches, and rope handles. Static mesh, closed: the lid does not open. No brands.",
     "bones": 0,
-    "triangles": 14208, "size_mm": [709, 405, 351], "materials": 1, "aim_m": 0.214, "texture": 4096, "web_mb": 7.1, "zip_mb": 52
+    "triangles": 14208, "size_mm": [709, 405, 351], "materials": 1, "aim_m": 0.214, "texture": 4096, "web_mb": 4.7, "zip_mb": 52
   },
   {
     "slug": "metal-locker",
@@ -212,7 +212,7 @@
     "kind": "Double steel locker",
     "text": "Pale green sheet steel eaten by rust, with louvres, number plates and recessed handles. Static mesh, closed: the doors do not open. No brands.",
     "bones": 0,
-    "triangles": 30088, "size_mm": [600, 539, 1800], "materials": 1, "aim_m": 0.934, "texture": 4096, "web_mb": 5.2, "zip_mb": 37
+    "triangles": 30088, "size_mm": [600, 539, 1800], "materials": 1, "aim_m": 0.934, "texture": 4096, "web_mb": 3.5, "zip_mb": 37
   },
   {
     "slug": "medical-case",
@@ -221,7 +221,7 @@
     "kind": "Enamelled first aid case",
     "text": "Cream enamel chipped down to rust, with steel corners, two latches and a carrying handle. Green cross and a label in Spanish. Static mesh, closed: the lid does not open. No brands.",
     "bones": 0,
-    "triangles": 11898, "size_mm": [500, 359, 298], "materials": 1, "aim_m": 0.281, "texture": 4096, "web_mb": 3.1, "zip_mb": 24
+    "triangles": 11898, "size_mm": [500, 359, 298], "materials": 1, "aim_m": 0.281, "texture": 4096, "web_mb": 2.1, "zip_mb": 24
   },
   {
     "slug": "wheelchair-folding",
@@ -230,7 +230,7 @@
     "kind": "Chromed ward wheelchair",
     "text": "Chromed tube frame with green vinyl, spoked wheels and drop-down footrests, one of them folded up. Blood soaked into the seat and back, finger smears and rust in the joints. Static mesh, wheels fixed in place; no bones and no brands.",
     "bones": 0,
-    "triangles": 54612, "size_mm": [1117, 685, 950], "materials": 2, "aim_m": 0.448, "texture": 4096, "web_mb": 13.2, "zip_mb": 90
+    "triangles": 54612, "size_mm": [1117, 685, 950], "materials": 2, "aim_m": 0.448, "texture": 4096, "web_mb": 9.3, "zip_mb": 90
   },
   {
     "slug": "wheelchair-antique",
@@ -239,7 +239,7 @@
     "kind": "Oak and cane sanatorium chair",
     "text": "High-backed 1930s chair in oak with woven cane panels, one of them torn through. Leather straps on the armrests, thin rubber tyres and old blood down the back. Static mesh, wheels fixed in place; no bones and no brands.",
     "bones": 0,
-    "triangles": 47642, "size_mm": [1100, 753, 1224], "materials": 3, "aim_m": 0.732, "texture": 4096, "web_mb": 25.4, "zip_mb": 154
+    "triangles": 47642, "size_mm": [1100, 753, 1224], "materials": 3, "aim_m": 0.732, "texture": 4096, "web_mb": 20.0, "zip_mb": 154
   },
   {
     "slug": "wheelchair-wrecked",
@@ -248,7 +248,7 @@
     "kind": "Tipped over and left to rust",
     "text": "The folding wheelchair on its side, short of a wheel, an armrest and a footrest. The wheel left is buckled with broken spokes, and the vinyl hangs in rags. Static mesh, posed as it rests on the floor; no bones and no brands.",
     "bones": 0,
-    "triangles": 35496, "size_mm": [1149, 950, 644], "materials": 2, "aim_m": 0.072, "texture": 4096, "web_mb": 12.6, "zip_mb": 82
+    "triangles": 35496, "size_mm": [1149, 950, 644], "materials": 2, "aim_m": 0.072, "texture": 4096, "web_mb": 9.0, "zip_mb": 82
   },
   {
     "slug": "crutch-wood",
@@ -284,7 +284,7 @@
     "kind": "Wooden crutch, snapped in two",
     "text": "The wooden crutch broken across both staves, with long pale splinters and blood on the break. Two halves in one static mesh, laid flat on the floor; no bones and no brands.",
     "bones": 0,
-    "triangles": 22180, "size_mm": [1536, 78, 570], "materials": 1, "aim_m": -0.094, "texture": 4096, "web_mb": 9.0, "zip_mb": 54
+    "triangles": 22180, "size_mm": [1536, 78, 570], "materials": 1, "aim_m": -0.094, "texture": 4096, "web_mb": 7.0, "zip_mb": 54
   },
   {
     "slug": "dead-aspidistra",
@@ -293,7 +293,7 @@
     "kind": "Dried-out potted plant",
     "text": "Clay pot and saucer with salt crust and a chipped rim. Long leaves gone brown, torn and drooping, some fallen on the floor. Static mesh; leaves are cut-out cards. No bones and no brands.",
     "bones": 0,
-    "triangles": 25560, "size_mm": [954, 866, 774], "materials": 2, "aim_m": 0.171, "texture": 4096, "web_mb": 18.0, "zip_mb": 111
+    "triangles": 25560, "size_mm": [954, 866, 774], "materials": 2, "aim_m": 0.171, "texture": 4096, "web_mb": 15.6, "zip_mb": 111
   },
   {
     "slug": "broken-flowerpot",
@@ -302,7 +302,7 @@
     "kind": "Tipped over and smashed",
     "text": "Clay pot on its side with a jagged break, shards around it, spilled soil and the root ball still attached to a dead rubber plant. Blood smeared on the clay. Static mesh, posed as it rests on the floor; no bones and no brands.",
     "bones": 0,
-    "triangles": 56942, "size_mm": [926, 995, 409], "materials": 2, "aim_m": 0.019, "texture": 4096, "web_mb": 20.4, "zip_mb": 120
+    "triangles": 56942, "size_mm": [926, 995, 409], "materials": 2, "aim_m": 0.019, "texture": 4096, "web_mb": 17.6, "zip_mb": 120
   },
   {
     "slug": "stone-urn",
@@ -311,7 +311,7 @@
     "kind": "Cast-stone garden urn",
     "text": "Fluted urn on a square plinth, with moss, black streaks and a dead shrub. A bloody handprint runs down the front. Static mesh; no bones and no brands.",
     "bones": 0,
-    "triangles": 54634, "size_mm": [960, 964, 1155], "materials": 2, "aim_m": 0.589, "texture": 4096, "web_mb": 20.9, "zip_mb": 121
+    "triangles": 54634, "size_mm": [960, 964, 1155], "materials": 2, "aim_m": 0.589, "texture": 4096, "web_mb": 18.1, "zip_mb": 121
   },
   {
     "slug": "rotten-planter",
@@ -320,7 +320,7 @@
     "kind": "Wooden trough, falling apart",
     "text": "Grey, rotten boards held by rusted straps. One board has dropped and the soil spills out. Dry grass, bare twigs and withered ivy over the edge. Static mesh; no bones and no brands.",
     "bones": 0,
-    "triangles": 60626, "size_mm": [1263, 882, 607], "materials": 2, "aim_m": 0.341, "texture": 4096, "web_mb": 20.3, "zip_mb": 125
+    "triangles": 60626, "size_mm": [1263, 882, 607], "materials": 2, "aim_m": 0.341, "texture": 4096, "web_mb": 16.5, "zip_mb": 125
   },
   {
     "slug": "fern-stand",
@@ -329,7 +329,7 @@
     "kind": "Wrought-iron plant stand",
     "text": "Rusted scrollwork stand with a green glazed pot and a dried fern hanging over the sides. Static mesh; the fronds are cut-out cards. No bones and no brands.",
     "bones": 0,
-    "triangles": 39904, "size_mm": [1012, 976, 1151], "materials": 2, "aim_m": 0.792, "texture": 4096, "web_mb": 15.5, "zip_mb": 97
+    "triangles": 39904, "size_mm": [1012, 976, 1151], "materials": 2, "aim_m": 0.792, "texture": 4096, "web_mb": 12.2, "zip_mb": 97
   },
   {
     "slug": "withered-roses",
@@ -338,7 +338,7 @@
     "kind": "Vase of dead flowers",
     "text": "White earthenware vase with a worn blue band, red and cream roses drooping on their stems and petals fallen around it. Static mesh, meant for a table or counter; no bones and no brands.",
     "bones": 0,
-    "triangles": 27008, "size_mm": [502, 583, 632], "materials": 2, "aim_m": 0.253, "texture": 4096, "web_mb": 12.1, "zip_mb": 79
+    "triangles": 27008, "size_mm": [502, 583, 632], "materials": 2, "aim_m": 0.253, "texture": 4096, "web_mb": 9.5, "zip_mb": 79
   },
   {
     "slug": "funeral-wreath",
@@ -347,7 +347,7 @@
     "kind": "Laurel wreath on an easel",
     "text": "Dry laurel with dead roses and chrysanthemums on a rusted easel. Purple ribbon with worn gold letters in Spanish: “No te olvidamos”, we will not forget you. Static mesh; no bones and no brands.",
     "bones": 0,
-    "triangles": 41250, "size_mm": [860, 727, 1194], "materials": 2, "aim_m": 0.542, "texture": 4096, "web_mb": 17.0, "zip_mb": 100
+    "triangles": 41250, "size_mm": [860, 727, 1194], "materials": 2, "aim_m": 0.542, "texture": 4096, "web_mb": 14.1, "zip_mb": 100
   },
   {
     "slug": "hydrotherapy-bath",
@@ -356,7 +356,7 @@
     "kind": "Canvas-covered restraint bath",
     "text": "Chipped enamel tub on iron feet with a canvas cover buckled over it, a hole for the head and a bloody tear in the middle. Two of its eleven straps are ripped off. Stagnant water inside; mixer column with taps and a dial thermometer. Static mesh. No bones and no brands.",
     "bones": 0,
-    "triangles": 73604, "size_mm": [2054, 864, 1098], "materials": 2, "aim_m": 0.546, "texture": 4096, "web_mb": 12.9, "zip_mb": 87
+    "triangles": 73604, "size_mm": [2054, 864, 1098], "materials": 2, "aim_m": 0.546, "texture": 4096, "web_mb": 9.8, "zip_mb": 87
   },
   {
     "slug": "electroshock-machine",
@@ -366,7 +366,7 @@
     "text": "Open case with two dials, knobs and switches on a black panel, a bite block, a record sheet and the electrode headband lying in front on its cable. Spanish labels. Static mesh. No bones and no brands.",
     "bones": 0,
     "tilt": 60,
-    "triangles": 29076, "size_mm": [495, 774, 462], "materials": 1, "aim_m": 0.034, "texture": 4096, "web_mb": 6.9, "zip_mb": 47
+    "triangles": 29076, "size_mm": [495, 774, 462], "materials": 1, "aim_m": 0.034, "texture": 4096, "web_mb": 5.0, "zip_mb": 47
   },
   {
     "slug": "straitjacket-hanging",
@@ -375,7 +375,7 @@
     "kind": "Canvas restraint jacket on a wall hook",
     "text": "Stained canvas on a hanger and hook, with leather straps, steel buckles, dried blood and a hand print. One back strap hangs loose. The back sits flat against the wall; the lining is modelled. Static mesh, not a garment for a character. No bones and no brands.",
     "bones": 0,
-    "triangles": 54820, "size_mm": [717, 149, 1463], "materials": 2, "aim_m": 1.635, "texture": 4096, "web_mb": 13.3, "zip_mb": 87
+    "triangles": 54820, "size_mm": [717, 149, 1463], "materials": 2, "aim_m": 1.635, "texture": 4096, "web_mb": 11.3, "zip_mb": 87
   },
   {
     "slug": "straitjacket-dropped",
@@ -384,7 +384,7 @@
     "kind": "Canvas restraint jacket on the floor",
     "text": "The same jacket fallen in a heap, unbuckled, one sleeve stretched out and blood smeared across it. Shown upright here; the FBX lies flat, settled on the floor. Static mesh. No bones and no brands.",
     "bones": 0,
-    "triangles": 54736, "size_mm": [995, 127, 1219], "materials": 2, "aim_m": 0.197, "texture": 4096, "web_mb": 12.6, "zip_mb": 82
+    "triangles": 54736, "size_mm": [995, 127, 1219], "materials": 2, "aim_m": 0.197, "texture": 4096, "web_mb": 10.8, "zip_mb": 82
   },
   {
     "slug": "restraint-bed",
@@ -393,7 +393,7 @@
     "kind": "Iron ward bed with leather straps",
     "text": "Green iron frame bolted to the floor, striped mattress, two tight straps, one hanging loose, and wrist and ankle cuffs. Dried blood and hand prints. Static mesh. No bones and no brands.",
     "bones": 0,
-    "triangles": 68612, "size_mm": [2172, 1386, 1039], "materials": 2, "aim_m": 0.379, "texture": 4096, "web_mb": 14.4, "zip_mb": 100
+    "triangles": 68612, "size_mm": [2172, 1386, 1039], "materials": 2, "aim_m": 0.379, "texture": 4096, "web_mb": 10.7, "zip_mb": 100
   },
   {
     "slug": "gutted-mattress",
@@ -403,7 +403,7 @@
     "text": "Striped ticking cut open twice, with the stuffing pulled out and tufts lying around it. Sweat rings and old blood. Static mesh. No bones and no brands.",
     "bones": 0,
     "tilt": 50,
-    "triangles": 107734, "size_mm": [1991, 1279, 185], "materials": 1, "aim_m": 0.111, "texture": 4096, "web_mb": 12.9, "zip_mb": 69
+    "triangles": 107734, "size_mm": [1991, 1279, 185], "materials": 1, "aim_m": 0.111, "texture": 4096, "web_mb": 11.6, "zip_mb": 69
   },
   {
     "slug": "cell-peephole",
@@ -422,7 +422,7 @@
     "text": "Steel hatch hanging open on two chains, with a metal tray, a tipped mug, a spoon and a bowl of dried food under a bloody smear. Spanish sign. Static mesh. No bones and no brands.",
     "bones": 0,
     "tilt": 62,
-    "triangles": 14022, "size_mm": [434, 261, 320], "materials": 1, "aim_m": -0.093, "texture": 4096, "web_mb": 4.4, "zip_mb": 28
+    "triangles": 14022, "size_mm": [434, 261, 320], "materials": 1, "aim_m": -0.093, "texture": 4096, "web_mb": 3.1, "zip_mb": 28
   },
   {
     "slug": "rotating-chair",
@@ -431,7 +431,7 @@
     "kind": "Asylum spinning chair, 19th century style",
     "text": "Slatted wooden chair on an iron pivot, turned by a hand crank, belt and pulley. Winged headrest, arm and leg cuffs, broken slats and old stains. Static mesh, nothing turns. No bones and no brands.",
     "bones": 0,
-    "triangles": 64012, "size_mm": [1699, 1080, 1594], "materials": 1, "aim_m": 0.546, "texture": 4096, "web_mb": 10.2, "zip_mb": 66
+    "triangles": 64012, "size_mm": [1699, 1080, 1594], "materials": 1, "aim_m": 0.546, "texture": 4096, "web_mb": 6.7, "zip_mb": 66
   },
   {
     "slug": "upright-piano",
@@ -440,7 +440,7 @@
     "kind": "Wrecked black piano, early 20th century style",
     "text": "Black lacquer worn to the wood, no top lid, so the hammers and strings show. Broken and sunken keys, snapped strings curling out, and a bloodstained lullaby on the stand with a Spanish scrawl: “keep playing”. Static mesh, the keys do not move. No bones and no brands.",
     "bones": 0,
-    "triangles": 44646, "size_mm": [1527, 604, 1492], "materials": 1, "aim_m": 1.048, "texture": 4096, "web_mb": 8.3, "zip_mb": 53
+    "triangles": 44646, "size_mm": [1527, 604, 1492], "materials": 1, "aim_m": 1.048, "texture": 4096, "web_mb": 5.3, "zip_mb": 53
   },
   {
     "slug": "television-cabinet",
@@ -449,7 +449,7 @@
     "kind": "Tube television, 1950s style",
     "text": "Smashed picture tube, bent rabbit-ear aerial, cream bezel with dials, and a wooden cabinet with one door open on old magazines. Spanish labels. Static mesh; the broken glass is painted opaque. No bones and no brands.",
     "bones": 0,
-    "triangles": 23046, "size_mm": [960, 924, 1399], "materials": 1, "aim_m": 0.811, "texture": 4096, "web_mb": 7.0, "zip_mb": 50
+    "triangles": 23046, "size_mm": [960, 924, 1399], "materials": 1, "aim_m": 0.811, "texture": 4096, "web_mb": 4.8, "zip_mb": 50
   },
   {
     "slug": "valve-radio",
@@ -459,7 +459,7 @@
     "text": "Rounded walnut case with torn speaker cloth, cream push buttons and a bloody hand print. The back is ripped off and the valves show. The dial lists cities in Spanish. Static mesh. No bones and no brands.",
     "bones": 0,
     "tilt": 70,
-    "triangles": 21500, "size_mm": [554, 291, 355], "materials": 1, "aim_m": 0.183, "texture": 4096, "web_mb": 6.9, "zip_mb": 46
+    "triangles": 21500, "size_mm": [554, 291, 355], "materials": 1, "aim_m": 0.183, "texture": 4096, "web_mb": 4.7, "zip_mb": 46
   },
   {
     "slug": "leatherette-sofa",
@@ -469,7 +469,7 @@
     "text": "Oxblood leatherette with buttons, piping and brass nails. Slashed cushions with the stuffing out, cigarette burns, sweat shine and dried blood. Static mesh. No bones and no brands.",
     "bones": 0,
     "tilt": 70,
-    "triangles": 128914, "size_mm": [2084, 893, 886], "materials": 1, "aim_m": 0.429, "texture": 4096, "web_mb": 11.2, "zip_mb": 63
+    "triangles": 128914, "size_mm": [2084, 893, 886], "materials": 1, "aim_m": 0.429, "texture": 4096, "web_mb": 9.2, "zip_mb": 63
   },
   {
     "slug": "leatherette-armchair",
@@ -479,7 +479,7 @@
     "text": "The armchair of the same set, slashed across the back and seat with the stuffing showing. Static mesh. No bones and no brands.",
     "bones": 0,
     "tilt": 70,
-    "triangles": 69378, "size_mm": [944, 845, 878], "materials": 1, "aim_m": 0.436, "texture": 4096, "web_mb": 8.1, "zip_mb": 58
+    "triangles": 69378, "size_mm": [944, 845, 878], "materials": 1, "aim_m": 0.436, "texture": 4096, "web_mb": 6.5, "zip_mb": 58
   },
   {
     "slug": "grandfather-clock",
@@ -488,7 +488,7 @@
     "kind": "Longcase clock, stopped",
     "text": "Dark wooden case with broken glass, a stained dial stopped just after three, a crooked pendulum and a weight fallen to the bottom. Static mesh, the door stays ajar. No bones and no brands.",
     "bones": 0,
-    "triangles": 18560, "size_mm": [486, 438, 2130], "materials": 1, "aim_m": 2.038, "texture": 4096, "web_mb": 7.7, "zip_mb": 53
+    "triangles": 18560, "size_mm": [486, 438, 2130], "materials": 1, "aim_m": 2.038, "texture": 4096, "web_mb": 5.1, "zip_mb": 53
   },
   {
     "slug": "typewriter",
@@ -498,7 +498,7 @@
     "text": "Black enamel chipped to rust, jammed type bars, missing keys and a night report in Spanish still in the roller. Static mesh. No bones and no brands.",
     "bones": 0,
     "tilt": 60,
-    "triangles": 27240, "size_mm": [447, 392, 372], "materials": 1, "aim_m": 0.09, "texture": 4096, "web_mb": 6.2, "zip_mb": 37
+    "triangles": 27240, "size_mm": [447, 392, 372], "materials": 1, "aim_m": 0.09, "texture": 4096, "web_mb": 4.2, "zip_mb": 37
   },
   {
     "slug": "telephone-switchboard",
@@ -507,7 +507,7 @@
     "kind": "Cord switchboard with ninety lines",
     "text": "Wooden cabinet with crossed cords and plugs, some torn out, a dial, a headset on its hook and a pinned notice in Spanish that forbids answering one extension. Static mesh. No bones and no brands.",
     "bones": 0,
-    "triangles": 55558, "size_mm": [779, 707, 1282], "materials": 1, "aim_m": 0.929, "texture": 4096, "web_mb": 8.1, "zip_mb": 49
+    "triangles": 55558, "size_mm": [779, 707, 1282], "materials": 1, "aim_m": 0.929, "texture": 4096, "web_mb": 5.9, "zip_mb": 49
   },
   {
     "slug": "chess-game",
@@ -517,7 +517,7 @@
     "text": "Worn folding board with boxwood and ebony pieces, some fallen, captured ones beside it and a bloody hand print across the squares. One mesh, the pieces do not come apart. No bones and no brands.",
     "bones": 0,
     "tilt": 48,
-    "triangles": 37376, "size_mm": [402, 540, 111], "materials": 1, "aim_m": 0.002, "texture": 4096, "web_mb": 5.0, "zip_mb": 26
+    "triangles": 37376, "size_mm": [402, 540, 111], "materials": 1, "aim_m": 0.002, "texture": 4096, "web_mb": 3.8, "zip_mb": 26
   },
   {
     "slug": "domino-game",
@@ -535,7 +535,7 @@
     "kind": "Old leather suitcase, standing",
     "text": "Scuffed leather with corner caps, straps, brass locks, a patient tag in Spanish and an old luggage sticker. Static mesh, it does not open. No bones and no brands.",
     "bones": 0,
-    "triangles": 21388, "size_mm": [633, 203, 437], "materials": 1, "aim_m": 0.208, "texture": 4096, "web_mb": 4.2, "zip_mb": 36
+    "triangles": 21388, "size_mm": [633, 203, 437], "materials": 1, "aim_m": 0.208, "texture": 4096, "web_mb": 3.0, "zip_mb": 36
   },
   {
     "slug": "open-suitcase",
@@ -545,7 +545,7 @@
     "text": "Open on the floor with folded pyjamas, tied letters, glasses and portraits with the faces scratched out. Stained striped lining with a bloody hand print. Static mesh. No bones and no brands.",
     "bones": 0,
     "tilt": 58,
-    "triangles": 54742, "size_mm": [592, 626, 474], "materials": 1, "aim_m": 0.06, "texture": 4096, "web_mb": 5.7, "zip_mb": 47
+    "triangles": 54742, "size_mm": [592, 626, 474], "materials": 1, "aim_m": 0.06, "texture": 4096, "web_mb": 4.5, "zip_mb": 47
   },
   {
     "slug": "suitcase-pile",
@@ -554,7 +554,7 @@
     "kind": "Unclaimed luggage, six cases",
     "text": "Five worn cases stacked askew and another leaning on them, in leather, vulcanised fibre and cardboard, with tags and stains. One static mesh. No bones and no brands.",
     "bones": 0,
-    "triangles": 97150, "size_mm": [934, 536, 831], "materials": 1, "aim_m": 0.552, "texture": 4096, "web_mb": 9.2, "zip_mb": 61
+    "triangles": 97150, "size_mm": [934, 536, 831], "materials": 1, "aim_m": 0.552, "texture": 4096, "web_mb": 7.4, "zip_mb": 61
   },
   {
     "slug": "church-pew",
@@ -564,7 +564,7 @@
     "text": "Dark oak with carved ends, a splintered back board, a bloody hand print and an open missal with a Spanish scrawl: “he does not hear us”. Kneeler and missal rack behind. Static mesh. No bones and no brands.",
     "bones": 0,
     "tilt": 70,
-    "triangles": 17132, "size_mm": [2106, 761, 934], "materials": 1, "aim_m": 0.218, "texture": 4096, "web_mb": 6.4, "zip_mb": 49
+    "triangles": 17132, "size_mm": [2106, 761, 934], "materials": 1, "aim_m": 0.218, "texture": 4096, "web_mb": 4.1, "zip_mb": 49
   },
   {
     "slug": "wall-crucifix",
@@ -573,7 +573,7 @@
     "kind": "Large carved crucifix for a wall",
     "text": "Painted wood carving with the paint flaked to the timber, a crown of thorns and brass caps on the cross. Flat back, ready to hang. Static mesh; the body starts from a CC0 MakeHuman mesh. No bones and no brands.",
     "bones": 0,
-    "triangles": 99788, "size_mm": [1168, 222, 1946], "materials": 1, "aim_m": 1.381, "texture": 4096, "web_mb": 6.8, "zip_mb": 39
+    "triangles": 99788, "size_mm": [1168, 222, 1946], "materials": 1, "aim_m": 1.381, "texture": 4096, "web_mb": 5.2, "zip_mb": 39
   },
   {
     "slug": "altar-cross",
@@ -592,7 +592,7 @@
     "text": "Chipped painted plaster, empty eye sockets weeping blood, a wire halo and the eyes on the plate she holds. One hand is broken off. Spanish name on the base. Static mesh; the body starts from a CC0 MakeHuman mesh. No bones and no brands.",
     "bones": 0,
     "tilt": 65,
-    "triangles": 107328, "size_mm": [526, 586, 1546], "materials": 1, "aim_m": 0.966, "texture": 4096, "web_mb": 7.4, "zip_mb": 45
+    "triangles": 107328, "size_mm": [526, 586, 1546], "materials": 1, "aim_m": 0.966, "texture": 4096, "web_mb": 5.4, "zip_mb": 45
   },
   {
     "slug": "votive-candle-stand",
@@ -602,7 +602,7 @@
     "text": "Burnt-down candles on brass dishes, wax hanging from the rails, a sand tray and a coin box forced open. Spanish enamel plate. Unlit, static mesh. No bones and no brands.",
     "bones": 0,
     "tilt": 70,
-    "triangles": 74370, "size_mm": [992, 592, 1360], "materials": 1, "aim_m": 0.952, "texture": 4096, "web_mb": 9.1, "zip_mb": 54
+    "triangles": 74370, "size_mm": [992, 592, 1360], "materials": 1, "aim_m": 0.952, "texture": 4096, "web_mb": 6.8, "zip_mb": 54
   },
   {
     "slug": "confessional",
@@ -611,7 +611,7 @@
     "kind": "Wooden confessional booth",
     "text": "Dark oak booth with a torn curtain, a stole over the half-open door and a lattice punched through on one side. Spanish card above the door. Static mesh, the door stays ajar. No bones and no brands.",
     "bones": 0,
-    "triangles": 57026, "size_mm": [1800, 1290, 2506], "materials": 2, "aim_m": 2.187, "texture": 4096, "web_mb": 14.5, "zip_mb": 112
+    "triangles": 57026, "size_mm": [1800, 1290, 2506], "materials": 2, "aim_m": 2.187, "texture": 4096, "web_mb": 9.0, "zip_mb": 112
   },
   {
     "slug": "closed-coffin",
@@ -621,7 +621,7 @@
     "text": "Dark wood with iron handles, brass wing screws, a small crucifix, a numbered plate in Spanish and a bloodstained strip of satin caught under the lid. Static mesh, it does not open. No bones and no brands.",
     "bones": 0,
     "tilt": 60,
-    "triangles": 33180, "size_mm": [1990, 727, 538], "materials": 1, "aim_m": 0.383, "texture": 4096, "web_mb": 7.7, "zip_mb": 53
+    "triangles": 33180, "size_mm": [1990, 727, 538], "materials": 1, "aim_m": 0.383, "texture": 4096, "web_mb": 5.1, "zip_mb": 53
   },
   {
     "slug": "open-coffin",
@@ -631,7 +631,7 @@
     "text": "Pleated satin stained by the body that lay there, a rosary left behind, and the lid scratched from the inside. Static mesh, the lid does not move. No bones and no brands.",
     "bones": 0,
     "tilt": 60,
-    "triangles": 112202, "size_mm": [2028, 961, 1057], "materials": 1, "aim_m": 0.238, "texture": 4096, "web_mb": 10.1, "zip_mb": 61
+    "triangles": 112202, "size_mm": [2028, 961, 1057], "materials": 1, "aim_m": 0.238, "texture": 4096, "web_mb": 7.5, "zip_mb": 61
   },
   {
     "slug": "prayer-kneeler",
@@ -641,7 +641,7 @@
     "text": "Oak kneeler with buttoned velvet, brass nails, a bone rosary hanging from the rest and dark stains where the knees go. Static mesh. No bones and no brands.",
     "bones": 0,
     "tilt": 65,
-    "triangles": 22184, "size_mm": [601, 550, 912], "materials": 1, "aim_m": 0.845, "texture": 4096, "web_mb": 6.2, "zip_mb": 42
+    "triangles": 22184, "size_mm": [601, 550, 912], "materials": 1, "aim_m": 0.845, "texture": 4096, "web_mb": 4.5, "zip_mb": 42
   },
   {
     "slug": "operating-lamp",
@@ -651,7 +651,7 @@
     "text": "White enamel dome with a ring of mirrors, several smashed, on a counterweighted arm. Bloody drag marks inside. Hangs from the ceiling: its rosette is at 1.30 m. Unlit, static mesh. No bones and no brands.",
     "bones": 0,
     "tilt": 108,
-    "triangles": 26610, "size_mm": [1414, 826, 1299], "materials": 1, "aim_m": 0.394, "texture": 4096, "web_mb": 6.4, "zip_mb": 40
+    "triangles": 26610, "size_mm": [1414, 826, 1299], "materials": 1, "aim_m": 0.394, "texture": 4096, "web_mb": 4.3, "zip_mb": 40
   },
   {
     "slug": "operating-table",
@@ -661,7 +661,7 @@
     "text": "Cracked black leather, slashed open at the chest, on an enamel pillar with a crank wheel and foot pedals. Leather straps on the waist and wrists. Static mesh, the sections do not move. No bones and no brands.",
     "bones": 0,
     "tilt": 62,
-    "triangles": 88946, "size_mm": [1709, 1866, 1354], "materials": 1, "aim_m": 0.817, "texture": 4096, "web_mb": 10.8, "zip_mb": 58
+    "triangles": 88946, "size_mm": [1709, 1866, 1354], "materials": 1, "aim_m": 0.817, "texture": 4096, "web_mb": 8.2, "zip_mb": 58
   },
   {
     "slug": "bellows-ventilator",
@@ -671,7 +671,7 @@
     "text": "Hospital green cabinet with three dials, an oxygen bottle, corrugated hoses and a hanging mask. The bellows sags to one side and a panel hangs open. Spanish labels. Static mesh. No bones and no brands.",
     "bones": 0,
     "tilt": 72,
-    "triangles": 61950, "size_mm": [921, 1020, 1592], "materials": 1, "aim_m": 0.856, "texture": 4096, "web_mb": 8.0, "zip_mb": 54
+    "triangles": 61950, "size_mm": [921, 1020, 1592], "materials": 1, "aim_m": 0.856, "texture": 4096, "web_mb": 5.4, "zip_mb": 54
   },
   {
     "slug": "defibrillator-cart",
@@ -681,7 +681,7 @@
     "text": "Smashed oscilloscope, one paddle on top and the other hanging from its coiled cable, and a bloodstained strip of paper still coming out. Spanish labels. Static mesh. No bones and no brands.",
     "bones": 0,
     "tilt": 70,
-    "triangles": 40340, "size_mm": [664, 833, 1228], "materials": 1, "aim_m": 1.135, "texture": 4096, "web_mb": 6.8, "zip_mb": 43
+    "triangles": 40340, "size_mm": [664, 833, 1228], "materials": 1, "aim_m": 1.135, "texture": 4096, "web_mb": 4.8, "zip_mb": 43
   },
   {
     "slug": "instrument-table",
@@ -691,7 +691,7 @@
     "text": "Bone saw, clamps, scissors, retractors, gauze and two kidney dishes laid out on a stained cloth. Steel stand on castors. The instruments are part of one static mesh. No bones and no brands.",
     "bones": 0,
     "tilt": 55,
-    "triangles": 120464, "size_mm": [699, 610, 923], "materials": 1, "aim_m": 0.878, "texture": 4096, "web_mb": 9.5, "zip_mb": 60
+    "triangles": 120464, "size_mm": [699, 610, 923], "materials": 1, "aim_m": 0.878, "texture": 4096, "web_mb": 7.8, "zip_mb": 60
   },
   {
     "slug": "scrub-sink",
@@ -701,7 +701,7 @@
     "text": "Wall-mounted sink full of bloody water, with elbow taps, a glass soap dispenser, two bars of soap and a towel over the edge. Spanish enamel plate. Flat back, static mesh. No bones and no brands.",
     "bones": 0,
     "tilt": 62,
-    "triangles": 46040, "size_mm": [1240, 518, 1345], "materials": 1, "aim_m": 1.161, "texture": 4096, "web_mb": 5.8, "zip_mb": 39
+    "triangles": 46040, "size_mm": [1240, 518, 1345], "materials": 1, "aim_m": 1.161, "texture": 4096, "web_mb": 4.1, "zip_mb": 39
   },
   {
     "slug": "specimen-cabinet",
@@ -711,7 +711,7 @@
     "text": "Labelled jars on four shelves: a head, a hand, organs and stranger things. One jar and one door are broken. Handwritten Spanish labels. Static mesh; the head and hand start from a CC0 MakeHuman mesh. No bones and no brands.",
     "bones": 0,
     "tilt": 78,
-    "triangles": 136444, "size_mm": [1080, 896, 1906], "materials": 2, "aim_m": 1.122, "texture": 4096, "web_mb": 11.4, "zip_mb": 63
+    "triangles": 136444, "size_mm": [1080, 896, 1906], "materials": 2, "aim_m": 1.122, "texture": 4096, "web_mb": 9.0, "zip_mb": 63
   },
   {
     "slug": "burnt-bed",
@@ -721,7 +721,7 @@
     "text": "Rust and scale on a warped frame, bare springs, a charred lump of mattress, a scrap of blanket and ash on the floor below. Static mesh. No bones and no brands.",
     "bones": 0,
     "tilt": 62,
-    "triangles": 201120, "size_mm": [1012, 2134, 1136], "materials": 1, "aim_m": 0.389, "texture": 4096, "web_mb": 17.1, "zip_mb": 81
+    "triangles": 201120, "size_mm": [1012, 2134, 1136], "materials": 1, "aim_m": 0.389, "texture": 4096, "web_mb": 15.1, "zip_mb": 81
   },
   {
     "slug": "burnt-iv-stand",
@@ -731,7 +731,7 @@
     "text": "Scorched steel pole sagging to one side, a melted bag still on its hook and castors fused into puddles. Static mesh. No bones and no brands.",
     "bones": 0,
     "tilt": 74,
-    "triangles": 30004, "size_mm": [583, 709, 1774], "materials": 1, "aim_m": 0.994, "texture": 4096, "web_mb": 6.0, "zip_mb": 39
+    "triangles": 30004, "size_mm": [583, 709, 1774], "materials": 1, "aim_m": 0.994, "texture": 4096, "web_mb": 5.0, "zip_mb": 39
   },
   {
     "slug": "antique-incubator",
@@ -741,7 +741,7 @@
     "text": "Hospital green cabinet with dials, porthole sleeves and bloody handprints on the glass. The temperature chart drops at 03:14. Empty inside. Spanish labels. Static mesh. No bones and no brands.",
     "bones": 0,
     "tilt": 72,
-    "triangles": 89058, "size_mm": [1157, 946, 1306], "materials": 2, "aim_m": 0.78, "texture": 4096, "web_mb": 10.0, "zip_mb": 60
+    "triangles": 89058, "size_mm": [1157, 946, 1306], "materials": 2, "aim_m": 0.78, "texture": 4096, "web_mb": 7.4, "zip_mb": 60
   },
   {
     "slug": "iron-cot",
@@ -751,7 +751,7 @@
     "text": "Bent bars, brass knobs, a stained mattress and blue blanket, a leather strap on the rail and a bent mobile of moons and stars. Empty. Static mesh. No bones and no brands.",
     "bones": 0,
     "tilt": 68,
-    "triangles": 125284, "size_mm": [1379, 858, 1423], "materials": 1, "aim_m": 0.52, "texture": 4096, "web_mb": 12.6, "zip_mb": 69
+    "triangles": 125284, "size_mm": [1379, 858, 1423], "materials": 1, "aim_m": 0.52, "texture": 4096, "web_mb": 10.0, "zip_mb": 69
   },
   {
     "slug": "baby-scale",
@@ -761,7 +761,7 @@
     "text": "Chipped white enamel tray and base, a brass beam that reads up to 10 kg and a stained cloth over the edge. Tabletop size, static mesh. No bones and no brands.",
     "bones": 0,
     "tilt": 70,
-    "triangles": 44856, "size_mm": [578, 367, 339], "materials": 1, "aim_m": 0.267, "texture": 4096, "web_mb": 5.1, "zip_mb": 37
+    "triangles": 44856, "size_mm": [578, 367, 339], "materials": 1, "aim_m": 0.267, "texture": 4096, "web_mb": 3.7, "zip_mb": 37
   },
   {
     "slug": "delivery-bed",
@@ -771,7 +771,7 @@
     "text": "Raised back, wrist straps, one snapped leg strap, a bloodstained sheet and an enamel bucket on the floor. Spanish enamel plate. Static mesh, the sections do not move. No bones and no brands.",
     "bones": 0,
     "tilt": 68,
-    "triangles": 111498, "size_mm": [999, 1494, 1338], "materials": 1, "aim_m": 0.871, "texture": 4096, "web_mb": 10.3, "zip_mb": 54
+    "triangles": 111498, "size_mm": [999, 1494, 1338], "materials": 1, "aim_m": 0.871, "texture": 4096, "web_mb": 8.0, "zip_mb": 54
   },
   {
     "slug": "rocking-horse",
@@ -781,7 +781,7 @@
     "text": "Cracked paint, leather saddle and bridle, a horsehair mane and one empty eye. Bloody finger marks on the neck and rump. Static mesh. No bones and no brands.",
     "bones": 0,
     "tilt": 76,
-    "triangles": 130494, "size_mm": [1360, 317, 1024], "materials": 1, "aim_m": 0.638, "texture": 4096, "web_mb": 10.5, "zip_mb": 46
+    "triangles": 130494, "size_mm": [1360, 317, 1024], "materials": 1, "aim_m": 0.638, "texture": 4096, "web_mb": 8.4, "zip_mb": 46
   },
   {
     "slug": "dolls-house",
@@ -791,7 +791,7 @@
     "text": "Missing roof tiles, tally marks on the wallpaper and a tiny family in the attic. One of them is somewhere else. Static mesh, the door does not move. No bones and no brands.",
     "bones": 0,
     "tilt": 72,
-    "triangles": 42416, "size_mm": [847, 674, 783], "materials": 1, "aim_m": 0.532, "texture": 4096, "web_mb": 8.0, "zip_mb": 46
+    "triangles": 42416, "size_mm": [847, 674, 783], "materials": 1, "aim_m": 0.532, "texture": 4096, "web_mb": 5.8, "zip_mb": 46
   },
   {
     "slug": "porcelain-doll",
@@ -801,7 +801,7 @@
     "text": "Half the forehead is gone and shows the hollow head. Glass eye, cracked glaze, a stained cotton dress and one arm lying beside it. Static mesh; the head and hands start from a CC0 MakeHuman mesh. No bones and no brands.",
     "bones": 0,
     "tilt": 74,
-    "triangles": 156400, "size_mm": [479, 410, 339], "materials": 1, "aim_m": 0.042, "texture": 4096, "web_mb": 9.1, "zip_mb": 43
+    "triangles": 156400, "size_mm": [479, 410, 339], "materials": 1, "aim_m": 0.042, "texture": 4096, "web_mb": 7.9, "zip_mb": 43
   },
   {
     "slug": "vintage-pram",
@@ -811,7 +811,7 @@
     "text": "Navy body with white lines, chrome springs, spoked wheels and a rumpled blanket inside. Static mesh, the wheels do not turn. No bones and no brands.",
     "bones": 0,
     "tilt": 66,
-    "triangles": 107048, "size_mm": [1291, 572, 1098], "materials": 1, "aim_m": 0.593, "texture": 4096, "web_mb": 10.6, "zip_mb": 62
+    "triangles": 107048, "size_mm": [1291, 572, 1098], "materials": 1, "aim_m": 0.593, "texture": 4096, "web_mb": 8.0, "zip_mb": 62
   },
   {
     "slug": "school-desk",
@@ -821,7 +821,7 @@
     "text": "Slanted wooden lid with an inkwell, a page of written punishment, a child's drawing and carved words. Spanish texts. Static mesh, the lid does not move. No bones and no brands.",
     "bones": 0,
     "tilt": 62,
-    "triangles": 10102, "size_mm": [628, 819, 712], "materials": 1, "aim_m": 0.693, "texture": 4096, "web_mb": 5.6, "zip_mb": 39
+    "triangles": 10102, "size_mm": [628, 819, 712], "materials": 1, "aim_m": 0.693, "texture": 4096, "web_mb": 3.9, "zip_mb": 39
   },
   {
     "slug": "sandbag-wall",
@@ -851,7 +851,7 @@
     "text": "Clear curtains on a pipe frame with bloody handprints, a wooden pallet, a rusty spray arm, a sprayer bottle and a sheet of instructions. Spanish texts. Static mesh, the curtains do not move. No bones and no brands.",
     "bones": 0,
     "tilt": 74,
-    "triangles": 107500, "size_mm": [2125, 1854, 2176], "materials": 2, "aim_m": 1.042, "texture": 4096, "web_mb": 8.4, "zip_mb": 62
+    "triangles": 107500, "size_mm": [2125, 1854, 2176], "materials": 2, "aim_m": 1.042, "texture": 4096, "web_mb": 7.0, "zip_mb": 62
   },
   {
     "slug": "biohazard-drums",
@@ -861,7 +861,7 @@
     "text": "One sealed, one overflowing with red bags and one on its side, with loose lids and a lost glove. Spanish labels. Static mesh; the glove starts from a CC0 MakeHuman mesh. No bones and no brands.",
     "bones": 0,
     "tilt": 64,
-    "triangles": 57982, "size_mm": [1946, 1906, 1215], "materials": 1, "aim_m": 0.704, "texture": 4096, "web_mb": 5.5, "zip_mb": 45
+    "triangles": 57982, "size_mm": [1946, 1906, 1215], "materials": 1, "aim_m": 0.704, "texture": 4096, "web_mb": 4.2, "zip_mb": 45
   },
   {
     "slug": "plastic-zip-door",
@@ -871,7 +871,7 @@
     "text": "Clear sheeting on a wooden frame that fits a doorway, with a hanging sign where the count of people inside has been crossed out. Bloody handprints. Spanish texts. Static mesh, the zipper does not move. No bones and no brands.",
     "bones": 0,
     "tilt": 82,
-    "triangles": 103146, "size_mm": [1366, 458, 2203], "materials": 2, "aim_m": 1.5, "texture": 4096, "web_mb": 8.1, "zip_mb": 51
+    "triangles": 103146, "size_mm": [1366, 458, 2203], "materials": 2, "aim_m": 1.5, "texture": 4096, "web_mb": 7.1, "zip_mb": 51
   },
   {
     "slug": "hazmat-suit",
@@ -901,7 +901,7 @@
     "text": "Three pigtail stakes, two strands of barbed wire and torn pieces of hospital cloth caught on the blades. 2.9 m long, repeat it to make a fence. Static mesh. No bones and no brands.",
     "bones": 0,
     "tilt": 74,
-    "triangles": 90312, "size_mm": [2855, 919, 1078], "materials": 1, "aim_m": 0.448, "texture": 4096, "web_mb": 11.1, "zip_mb": 66
+    "triangles": 90312, "size_mm": [2855, 919, 1078], "materials": 1, "aim_m": 0.448, "texture": 4096, "web_mb": 8.2, "zip_mb": 66
   },
   {
     "slug": "cheval-de-frise",
@@ -911,7 +911,7 @@
     "text": "Sixteen stakes tied with wire, one snapped, barbed wire between the points, bloody rags and a red stop plate. Spanish texts. Static mesh. No bones and no brands.",
     "bones": 0,
     "tilt": 72,
-    "triangles": 89102, "size_mm": [2321, 1488, 1203], "materials": 1, "aim_m": 0.95, "texture": 4096, "web_mb": 8.1, "zip_mb": 61
+    "triangles": 89102, "size_mm": [2321, 1488, 1203], "materials": 1, "aim_m": 0.95, "texture": 4096, "web_mb": 6.5, "zip_mb": 61
   },
   {
     "slug": "windsock",
@@ -932,5 +932,125 @@
     "bones": 0,
     "tilt": 60,
     "triangles": 17160, "size_mm": [429, 763, 334], "materials": 1, "aim_m": 0.195, "texture": 4096, "web_mb": 1.7, "zip_mb": 22
+  },
+  {
+    "slug": "broken-angel",
+    "name": "Broken Angel",
+    "group": "furniture",
+    "kind": "Weeping stone angel with a snapped wing",
+    "text": "Praying cemetery angel in stained stone, black tears down the face and the missing wing in pieces on the ground. Static mesh; the figure starts from a CC0 MakeHuman mesh. No bones and no brands.",
+    "bones": 0,
+    "tilt": 78,
+    "triangles": 224670, "size_mm": [1446, 2268, 1940], "materials": 1, "aim_m": 1.779, "texture": 4096, "web_mb": 13.2, "zip_mb": 84
+  },
+  {
+    "slug": "nurse-headstone",
+    "name": "Nurse Headstone",
+    "group": "furniture",
+    "kind": "Leaning headstone of a night nurse",
+    "text": "The inscription says she still makes her rounds. Burnt-down candles, dead flowers and moss at the foot. Spanish texts. Static mesh. No bones and no brands.",
+    "bones": 0,
+    "tilt": 74,
+    "triangles": 45800, "size_mm": [1108, 846, 1001], "materials": 1, "aim_m": 0.069, "texture": 4096, "web_mb": 6.4, "zip_mb": 55
+  },
+  {
+    "slug": "broken-headstone",
+    "name": "Broken Headstone",
+    "group": "furniture",
+    "kind": "Headstone snapped in two",
+    "text": "The top half lies in front of the stump, and the warning reads across both pieces: nobody should dig. Blood on the stone. Spanish texts. Static mesh. No bones and no brands.",
+    "bones": 0,
+    "tilt": 62,
+    "triangles": 42330, "size_mm": [1013, 1250, 401], "materials": 1, "aim_m": 0.064, "texture": 4096, "web_mb": 7.3, "zip_mb": 63
+  },
+  {
+    "slug": "stone-grave-cross",
+    "name": "Stone Grave Cross",
+    "group": "furniture",
+    "kind": "Stepped stone cross with a broken arm",
+    "text": "Marker for the 214 unnamed graves of the sanatorium, with moss and rain stains. Spanish texts. Static mesh. No bones and no brands.",
+    "bones": 0,
+    "tilt": 78,
+    "triangles": 72896, "size_mm": [1344, 1467, 1847], "materials": 1, "aim_m": 0.166, "texture": 4096, "web_mb": 8.2, "zip_mb": 70
+  },
+  {
+    "slug": "iron-grave-crosses",
+    "name": "Iron Grave Crosses",
+    "group": "furniture",
+    "kind": "Three rusty wrought iron crosses",
+    "text": "Mass grave markers with a patient number instead of a name, leaning in the mud. Static mesh. No bones and no brands.",
+    "bones": 0,
+    "tilt": 76,
+    "triangles": 62368, "size_mm": [2286, 1151, 961], "materials": 1, "aim_m": 0.502, "texture": 4096, "web_mb": 6.1, "zip_mb": 50
+  },
+  {
+    "slug": "fresh-grave",
+    "name": "Fresh Grave",
+    "group": "furniture",
+    "kind": "Disturbed mound with a hand reaching out",
+    "text": "Loose soil, a cross made of planks, a shovel left standing and a dead hand coming out of the ground. Static mesh; the hand starts from a CC0 MakeHuman mesh. No bones and no brands.",
+    "bones": 0,
+    "tilt": 80,
+    "triangles": 31470, "size_mm": [2186, 1041, 1249], "materials": 1, "aim_m": 0.259, "texture": 4096, "web_mb": 6.8, "zip_mb": 62
+  },
+  {
+    "slug": "rusty-swing",
+    "name": "Rusty Swing",
+    "group": "furniture",
+    "kind": "Children's swing set with a fallen seat",
+    "text": "One seat is stained with blood, the other hangs from a single chain. Flaking paint and rust. Static mesh, the seats do not move. No bones and no brands.",
+    "bones": 0,
+    "tilt": 80,
+    "triangles": 45692, "size_mm": [3051, 1886, 2141], "materials": 1, "aim_m": 0.005, "texture": 4096, "web_mb": 6.5, "zip_mb": 57
+  },
+  {
+    "slug": "phone-booth",
+    "name": "Phone Booth",
+    "group": "furniture",
+    "kind": "Smashed booth with the receiver off the hook",
+    "text": "Broken panes, a crossed-out phone book, blood, and a sign saying there is no line, yet it still rings. Spanish texts. Static mesh. No bones and no brands.",
+    "bones": 0,
+    "tilt": 80,
+    "triangles": 23330, "size_mm": [1015, 1585, 2366], "materials": 2, "aim_m": 1.355, "texture": 4096, "web_mb": 6.0, "zip_mb": 57
+  },
+  {
+    "slug": "dirt-wheelbarrow",
+    "name": "Dirt Wheelbarrow",
+    "group": "furniture",
+    "kind": "Rusty wheelbarrow with a boot in the soil",
+    "text": "Flat tyre, a shovel and a load of earth with a boot sticking out of it. Static mesh. No bones and no brands.",
+    "bones": 0,
+    "tilt": 68,
+    "triangles": 23190, "size_mm": [1771, 884, 1584], "materials": 1, "aim_m": 0.646, "texture": 4096, "web_mb": 4.4, "zip_mb": 52
+  },
+  {
+    "slug": "garden-tools",
+    "name": "Garden Tools",
+    "group": "furniture",
+    "kind": "Spade, hoe, fork and rake against a wall",
+    "text": "With a watering can, shears and a sack on the ground. Rust, dry mud and blood on the metal. Made to stand against a wall. Static mesh. No bones and no brands.",
+    "bones": 0,
+    "tilt": 74,
+    "triangles": 20976, "size_mm": [2135, 668, 1498], "materials": 1, "aim_m": 0.068, "texture": 4096, "web_mb": 4.5, "zip_mb": 56
+  },
+  {
+    "slug": "patient-mailbox",
+    "name": "Patient Mailbox",
+    "group": "furniture",
+    "kind": "Burst mailbox full of letters never sent",
+    "text": "The letters the patients wrote, held back until the door gave way and they spilled on the ground. Spanish texts. Static mesh, the door does not move. No bones and no brands.",
+    "bones": 0,
+    "tilt": 74,
+    "triangles": 16096, "size_mm": [783, 1107, 1298], "materials": 1, "aim_m": 0.161, "texture": 4096, "web_mb": 2.2, "zip_mb": 29
+  },
+  {
+    "slug": "notice-board",
+    "name": "Notice Board",
+    "group": "furniture",
+    "kind": "Roofed board with missing person posters",
+    "text": "Torn wire mesh, visiting rules, faded faces of the missing and a note from someone who counted the graves. Spanish texts. Static mesh. No bones and no brands.",
+    "bones": 0,
+    "tilt": 80,
+    "triangles": 31248, "size_mm": [2140, 1110, 2191], "materials": 1, "aim_m": 0.022, "texture": 4096, "web_mb": 3.1, "zip_mb": 39
   }
 ]

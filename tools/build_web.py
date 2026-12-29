@@ -92,7 +92,8 @@ with tempfile.TemporaryDirectory() as tmp:
                 cutout = not plastic and image.mode == "RGBA" and image.getextrema()[3][0] < 128
             image = image.convert("RGBA" if plastic or (cutout and kind == "BaseColor") else "RGB")
             largest = max(largest, *image.size)
-            image.thumbnail((limit, limit), Image.LANCZOS)
+            side = limit // 2 if kind == "ORM" and limit > 2048 else limit  # GitHub Pages stops at 1 GB
+            image.thumbnail((side, side), Image.LANCZOS)
             if kind == "NormalDX":  # glTF wants OpenGL normals
                 r, g, b = image.split()
                 image = Image.merge("RGB", (r, ImageOps.invert(g), b))
@@ -101,7 +102,7 @@ with tempfile.TemporaryDirectory() as tmp:
                 image.save(out, quality=84)
             else:  # data maps need 4:4:4, which lossy WebP lacks
                 out = Path(tmp) / f"{name}_{kind}.jpg"
-                image.save(out, quality=82, subsampling=0, optimize=True)
+                image.save(out, quality=82, subsampling=0, optimize=True, progressive=True)
             maps[kind] = bpy.data.images.load(str(out))
             if kind != "BaseColor":
                 maps[kind].colorspace_settings.name = "Non-Color"
